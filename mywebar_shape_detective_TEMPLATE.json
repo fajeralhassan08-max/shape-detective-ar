@@ -1,0 +1,3958 @@
+{
+ "objects": [
+  {
+   "id": -700000100,
+   "object_list_id": 12,
+   "caption_tooltip": "Color 0xffffff, Intensity 1",
+   "transform_pos_x": 0.0,
+   "transform_pos_y": 0.0,
+   "transform_pos_z": 0.0,
+   "transform_rot_x": 0.0,
+   "transform_rot_y": 0.0,
+   "transform_rot_z": 0.0,
+   "transform_rot_w": 0,
+   "transform_scale": 1,
+   "scene_template_transform": "",
+   "vars": {
+    "Color": "0xffffff",
+    "Intensity": "1.0"
+   },
+   "created_at": "2026-12-15T17:30:00.000000Z",
+   "updated_at": "2026-12-15T17:30:00.000000Z",
+   "transform_scale_x": 1.0,
+   "transform_scale_y": 1.0,
+   "transform_scale_z": 1.0,
+   "visible": true,
+   "object_list_version_id": 533,
+   "behaviours": []
+  },
+  {
+   "id": -700000200,
+   "object_list_id": 1,
+   "caption_tooltip": "floor_geometric.jpg",
+   "transform_pos_x": 0.0,
+   "transform_pos_y": 0.0,
+   "transform_pos_z": 0.0,
+   "transform_rot_x": 4.712,
+   "transform_rot_y": 0.0,
+   "transform_rot_z": 0.0,
+   "transform_rot_w": 0,
+   "transform_scale": 1,
+   "scene_template_transform": "",
+   "vars": {
+    "url": "https://cdn.jsdelivr.net/gh/YOUR_GITHUB_USERNAME/shape-detective-ar@main/assets/img/floor_geometric.jpg",
+    "Alpha_Transparency": "1"
+   },
+   "created_at": "2026-12-15T17:30:00.000000Z",
+   "updated_at": "2026-12-15T17:30:00.000000Z",
+   "transform_scale_x": 10.0,
+   "transform_scale_y": 10.0,
+   "transform_scale_z": 10.0,
+   "visible": true,
+   "object_list_version_id": 521,
+   "behaviours": []
+  },
+  {
+   "id": -700000300,
+   "object_list_id": 1,
+   "caption_tooltip": "wall_back_city.jpg",
+   "transform_pos_x": 0.0,
+   "transform_pos_y": 2.812,
+   "transform_pos_z": -5.0,
+   "transform_rot_x": 0.0,
+   "transform_rot_y": 0.0,
+   "transform_rot_z": 0.0,
+   "transform_rot_w": 0,
+   "transform_scale": 1,
+   "scene_template_transform": "",
+   "vars": {
+    "url": "https://cdn.jsdelivr.net/gh/YOUR_GITHUB_USERNAME/shape-detective-ar@main/assets/img/wall_back_city.jpg",
+    "Alpha_Transparency": "1"
+   },
+   "created_at": "2026-12-15T17:30:00.000000Z",
+   "updated_at": "2026-12-15T17:30:00.000000Z",
+   "transform_scale_x": 10.0,
+   "transform_scale_y": 10.0,
+   "transform_scale_z": 10.0,
+   "visible": true,
+   "object_list_version_id": 521,
+   "behaviours": []
+  },
+  {
+   "id": -700000400,
+   "object_list_id": 1,
+   "caption_tooltip": "wall_left_caseboard.jpg",
+   "transform_pos_x": -5.0,
+   "transform_pos_y": 2.812,
+   "transform_pos_z": 0.0,
+   "transform_rot_x": 0.0,
+   "transform_rot_y": 1.571,
+   "transform_rot_z": 0.0,
+   "transform_rot_w": 0,
+   "transform_scale": 1,
+   "scene_template_transform": "",
+   "vars": {
+    "url": "https://cdn.jsdelivr.net/gh/YOUR_GITHUB_USERNAME/shape-detective-ar@main/assets/img/wall_left_caseboard.jpg",
+    "Alpha_Transparency": "1"
+   },
+   "created_at": "2026-12-15T17:30:00.000000Z",
+   "updated_at": "2026-12-15T17:30:00.000000Z",
+   "transform_scale_x": 10.0,
+   "transform_scale_y": 10.0,
+   "transform_scale_z": 10.0,
+   "visible": true,
+   "object_list_version_id": 521,
+   "behaviours": []
+  },
+  {
+   "id": -700000500,
+   "object_list_id": 1,
+   "caption_tooltip": "wall_right_citymap.jpg",
+   "transform_pos_x": 5.0,
+   "transform_pos_y": 2.812,
+   "transform_pos_z": 0.0,
+   "transform_rot_x": 0.0,
+   "transform_rot_y": -1.571,
+   "transform_rot_z": 0.0,
+   "transform_rot_w": 0,
+   "transform_scale": 1,
+   "scene_template_transform": "",
+   "vars": {
+    "url": "https://cdn.jsdelivr.net/gh/YOUR_GITHUB_USERNAME/shape-detective-ar@main/assets/img/wall_right_citymap.jpg",
+    "Alpha_Transparency": "1"
+   },
+   "created_at": "2026-12-15T17:30:00.000000Z",
+   "updated_at": "2026-12-15T17:30:00.000000Z",
+   "transform_scale_x": 10.0,
+   "transform_scale_y": 10.0,
+   "transform_scale_z": 10.0,
+   "visible": true,
+   "object_list_version_id": 521,
+   "behaviours": []
+  },
+  {
+   "id": -700000600,
+   "object_list_id": 1,
+   "caption_tooltip": "title_board.png",
+   "transform_pos_x": 0.0,
+   "transform_pos_y": 4.55,
+   "transform_pos_z": -4.92,
+   "transform_rot_x": 0.0,
+   "transform_rot_y": 0.0,
+   "transform_rot_z": 0.0,
+   "transform_rot_w": 0,
+   "transform_scale": 1,
+   "scene_template_transform": "",
+   "vars": {
+    "url": "https://cdn.jsdelivr.net/gh/YOUR_GITHUB_USERNAME/shape-detective-ar@main/assets/img/title_board.png",
+    "Alpha_Transparency": "1"
+   },
+   "created_at": "2026-12-15T17:30:00.000000Z",
+   "updated_at": "2026-12-15T17:30:00.000000Z",
+   "transform_scale_x": 4.2,
+   "transform_scale_y": 4.2,
+   "transform_scale_z": 4.2,
+   "visible": true,
+   "object_list_version_id": 521,
+   "behaviours": [
+    {
+     "id": 9100001,
+     "behaviour_list_id": 1,
+     "page_object_id": -700000600,
+     "source_page_object_id": -700000600,
+     "vars": {
+      "url": "https://YOUR_GITHUB_USERNAME.github.io/shape-detective-ar/training/index.html#home",
+      "target": "_blank"
+     },
+     "created_at": "2026-12-15T17:30:00.000000Z",
+     "updated_at": "2026-12-15T17:30:00.000000Z"
+    }
+   ]
+  },
+  {
+   "id": -700000700,
+   "object_list_id": 2,
+   "caption_tooltip": "decor_floating_icosahedron.glb",
+   "transform_pos_x": -3.9,
+   "transform_pos_y": 4.1,
+   "transform_pos_z": -4.1,
+   "transform_rot_x": 0.0,
+   "transform_rot_y": 0.0,
+   "transform_rot_z": 0.0,
+   "transform_rot_w": 0,
+   "transform_scale": 1,
+   "scene_template_transform": "",
+   "vars": {
+    "url": "https://cdn.jsdelivr.net/gh/YOUR_GITHUB_USERNAME/shape-detective-ar@main/assets/models/decor_floating_icosahedron.glb"
+   },
+   "created_at": "2026-12-15T17:30:00.000000Z",
+   "updated_at": "2026-12-15T17:30:00.000000Z",
+   "transform_scale_x": 1.0,
+   "transform_scale_y": 1.0,
+   "transform_scale_z": 1.0,
+   "visible": true,
+   "object_list_version_id": 524,
+   "behaviours": [
+    {
+     "id": 9100002,
+     "behaviour_list_id": 7,
+     "page_object_id": -700000700,
+     "source_page_object_id": -700000700,
+     "vars": {
+      "Index": "0",
+      "Loop": "1",
+      "Stop_animation_on_last_frame": "1",
+      "Delay": "0"
+     },
+     "created_at": "2026-12-15T17:30:00.000000Z",
+     "updated_at": "2026-12-15T17:30:00.000000Z"
+    }
+   ]
+  },
+  {
+   "id": -700000800,
+   "object_list_id": 2,
+   "caption_tooltip": "decor_floating_octahedron.glb",
+   "transform_pos_x": 3.9,
+   "transform_pos_y": 4.2,
+   "transform_pos_z": -4.1,
+   "transform_rot_x": 0.0,
+   "transform_rot_y": 0.0,
+   "transform_rot_z": 0.0,
+   "transform_rot_w": 0,
+   "transform_scale": 1,
+   "scene_template_transform": "",
+   "vars": {
+    "url": "https://cdn.jsdelivr.net/gh/YOUR_GITHUB_USERNAME/shape-detective-ar@main/assets/models/decor_floating_octahedron.glb"
+   },
+   "created_at": "2026-12-15T17:30:00.000000Z",
+   "updated_at": "2026-12-15T17:30:00.000000Z",
+   "transform_scale_x": 1.0,
+   "transform_scale_y": 1.0,
+   "transform_scale_z": 1.0,
+   "visible": true,
+   "object_list_version_id": 524,
+   "behaviours": [
+    {
+     "id": 9100003,
+     "behaviour_list_id": 7,
+     "page_object_id": -700000800,
+     "source_page_object_id": -700000800,
+     "vars": {
+      "Index": "0",
+      "Loop": "1",
+      "Stop_animation_on_last_frame": "1",
+      "Delay": "0"
+     },
+     "created_at": "2026-12-15T17:30:00.000000Z",
+     "updated_at": "2026-12-15T17:30:00.000000Z"
+    }
+   ]
+  },
+  {
+   "id": -700000900,
+   "object_list_id": 2,
+   "caption_tooltip": "decor_floating_star_gem.glb",
+   "transform_pos_x": -4.2,
+   "transform_pos_y": 3.6,
+   "transform_pos_z": 2.6,
+   "transform_rot_x": 0.0,
+   "transform_rot_y": 0.0,
+   "transform_rot_z": 0.0,
+   "transform_rot_w": 0,
+   "transform_scale": 1,
+   "scene_template_transform": "",
+   "vars": {
+    "url": "https://cdn.jsdelivr.net/gh/YOUR_GITHUB_USERNAME/shape-detective-ar@main/assets/models/decor_floating_star_gem.glb"
+   },
+   "created_at": "2026-12-15T17:30:00.000000Z",
+   "updated_at": "2026-12-15T17:30:00.000000Z",
+   "transform_scale_x": 1.0,
+   "transform_scale_y": 1.0,
+   "transform_scale_z": 1.0,
+   "visible": true,
+   "object_list_version_id": 524,
+   "behaviours": [
+    {
+     "id": 9100004,
+     "behaviour_list_id": 7,
+     "page_object_id": -700000900,
+     "source_page_object_id": -700000900,
+     "vars": {
+      "Index": "0",
+      "Loop": "1",
+      "Stop_animation_on_last_frame": "1",
+      "Delay": "0"
+     },
+     "created_at": "2026-12-15T17:30:00.000000Z",
+     "updated_at": "2026-12-15T17:30:00.000000Z"
+    }
+   ]
+  },
+  {
+   "id": -700001000,
+   "object_list_id": 2,
+   "caption_tooltip": "decor_floating_icosahedron.glb",
+   "transform_pos_x": 4.2,
+   "transform_pos_y": 3.6,
+   "transform_pos_z": 2.6,
+   "transform_rot_x": 0.0,
+   "transform_rot_y": 0.0,
+   "transform_rot_z": 0.0,
+   "transform_rot_w": 0,
+   "transform_scale": 1,
+   "scene_template_transform": "",
+   "vars": {
+    "url": "https://cdn.jsdelivr.net/gh/YOUR_GITHUB_USERNAME/shape-detective-ar@main/assets/models/decor_floating_icosahedron.glb"
+   },
+   "created_at": "2026-12-15T17:30:00.000000Z",
+   "updated_at": "2026-12-15T17:30:00.000000Z",
+   "transform_scale_x": 1.0,
+   "transform_scale_y": 1.0,
+   "transform_scale_z": 1.0,
+   "visible": true,
+   "object_list_version_id": 524,
+   "behaviours": [
+    {
+     "id": 9100005,
+     "behaviour_list_id": 7,
+     "page_object_id": -700001000,
+     "source_page_object_id": -700001000,
+     "vars": {
+      "Index": "0",
+      "Loop": "1",
+      "Stop_animation_on_last_frame": "1",
+      "Delay": "0"
+     },
+     "created_at": "2026-12-15T17:30:00.000000Z",
+     "updated_at": "2026-12-15T17:30:00.000000Z"
+    }
+   ]
+  },
+  {
+   "id": -700001100,
+   "object_list_id": 2,
+   "caption_tooltip": "desk_investigation.glb",
+   "transform_pos_x": 0.0,
+   "transform_pos_y": 0.0,
+   "transform_pos_z": -0.6,
+   "transform_rot_x": 0.0,
+   "transform_rot_y": 0.0,
+   "transform_rot_z": 0.0,
+   "transform_rot_w": 0,
+   "transform_scale": 1,
+   "scene_template_transform": "",
+   "vars": {
+    "url": "https://cdn.jsdelivr.net/gh/YOUR_GITHUB_USERNAME/shape-detective-ar@main/assets/models/desk_investigation.glb"
+   },
+   "created_at": "2026-12-15T17:30:00.000000Z",
+   "updated_at": "2026-12-15T17:30:00.000000Z",
+   "transform_scale_x": 1.0,
+   "transform_scale_y": 1.0,
+   "transform_scale_z": 1.0,
+   "visible": true,
+   "object_list_version_id": 524,
+   "behaviours": []
+  },
+  {
+   "id": -700001200,
+   "object_list_id": 2,
+   "caption_tooltip": "desk_case_folders.glb",
+   "transform_pos_x": -0.55,
+   "transform_pos_y": 0.88,
+   "transform_pos_z": -0.65,
+   "transform_rot_x": 0.0,
+   "transform_rot_y": 0.2,
+   "transform_rot_z": 0.0,
+   "transform_rot_w": 0,
+   "transform_scale": 1,
+   "scene_template_transform": "",
+   "vars": {
+    "url": "https://cdn.jsdelivr.net/gh/YOUR_GITHUB_USERNAME/shape-detective-ar@main/assets/models/desk_case_folders.glb"
+   },
+   "created_at": "2026-12-15T17:30:00.000000Z",
+   "updated_at": "2026-12-15T17:30:00.000000Z",
+   "transform_scale_x": 1.0,
+   "transform_scale_y": 1.0,
+   "transform_scale_z": 1.0,
+   "visible": true,
+   "object_list_version_id": 524,
+   "behaviours": [
+    {
+     "id": 9100006,
+     "behaviour_list_id": 1,
+     "page_object_id": -700001200,
+     "source_page_object_id": -700001200,
+     "vars": {
+      "url": "https://YOUR_GITHUB_USERNAME.github.io/shape-detective-ar/training/index.html#home",
+      "target": "_blank"
+     },
+     "created_at": "2026-12-15T17:30:00.000000Z",
+     "updated_at": "2026-12-15T17:30:00.000000Z"
+    }
+   ]
+  },
+  {
+   "id": -700001300,
+   "object_list_id": 2,
+   "caption_tooltip": "desk_secret_envelopes.glb",
+   "transform_pos_x": 0.05,
+   "transform_pos_y": 0.88,
+   "transform_pos_z": -0.45,
+   "transform_rot_x": 0.0,
+   "transform_rot_y": -0.2,
+   "transform_rot_z": 0.0,
+   "transform_rot_w": 0,
+   "transform_scale": 1,
+   "scene_template_transform": "",
+   "vars": {
+    "url": "https://cdn.jsdelivr.net/gh/YOUR_GITHUB_USERNAME/shape-detective-ar@main/assets/models/desk_secret_envelopes.glb"
+   },
+   "created_at": "2026-12-15T17:30:00.000000Z",
+   "updated_at": "2026-12-15T17:30:00.000000Z",
+   "transform_scale_x": 1.0,
+   "transform_scale_y": 1.0,
+   "transform_scale_z": 1.0,
+   "visible": true,
+   "object_list_version_id": 524,
+   "behaviours": [
+    {
+     "id": 9100007,
+     "behaviour_list_id": 1,
+     "page_object_id": -700001300,
+     "source_page_object_id": -700001300,
+     "vars": {
+      "url": "https://YOUR_GITHUB_USERNAME.github.io/shape-detective-ar/training/index.html#box",
+      "target": "_blank"
+     },
+     "created_at": "2026-12-15T17:30:00.000000Z",
+     "updated_at": "2026-12-15T17:30:00.000000Z"
+    }
+   ]
+  },
+  {
+   "id": -700001400,
+   "object_list_id": 2,
+   "caption_tooltip": "desk_magnifier.glb",
+   "transform_pos_x": 0.6,
+   "transform_pos_y": 0.88,
+   "transform_pos_z": -0.6,
+   "transform_rot_x": 0.0,
+   "transform_rot_y": 0.0,
+   "transform_rot_z": 0.0,
+   "transform_rot_w": 0,
+   "transform_scale": 1,
+   "scene_template_transform": "",
+   "vars": {
+    "url": "https://cdn.jsdelivr.net/gh/YOUR_GITHUB_USERNAME/shape-detective-ar@main/assets/models/desk_magnifier.glb"
+   },
+   "created_at": "2026-12-15T17:30:00.000000Z",
+   "updated_at": "2026-12-15T17:30:00.000000Z",
+   "transform_scale_x": 0.9,
+   "transform_scale_y": 0.9,
+   "transform_scale_z": 0.9,
+   "visible": true,
+   "object_list_version_id": 524,
+   "behaviours": [
+    {
+     "id": 9100008,
+     "behaviour_list_id": 7,
+     "page_object_id": -700001400,
+     "source_page_object_id": -700001400,
+     "vars": {
+      "Index": "0",
+      "Loop": "1",
+      "Stop_animation_on_last_frame": "1",
+      "Delay": "0"
+     },
+     "created_at": "2026-12-15T17:30:00.000000Z",
+     "updated_at": "2026-12-15T17:30:00.000000Z"
+    },
+    {
+     "id": 9100009,
+     "behaviour_list_id": 1,
+     "page_object_id": -700001400,
+     "source_page_object_id": -700001400,
+     "vars": {
+      "url": "https://YOUR_GITHUB_USERNAME.github.io/shape-detective-ar/training/index.html#home",
+      "target": "_blank"
+     },
+     "created_at": "2026-12-15T17:30:00.000000Z",
+     "updated_at": "2026-12-15T17:30:00.000000Z"
+    }
+   ]
+  },
+  {
+   "id": -700001500,
+   "object_list_id": 1,
+   "caption_tooltip": "detective_nabeeh.png",
+   "transform_pos_x": -1.6,
+   "transform_pos_y": 1.25,
+   "transform_pos_z": -0.25,
+   "transform_rot_x": 0.0,
+   "transform_rot_y": 0.25,
+   "transform_rot_z": 0.0,
+   "transform_rot_w": 0,
+   "transform_scale": 1,
+   "scene_template_transform": "",
+   "vars": {
+    "url": "https://cdn.jsdelivr.net/gh/YOUR_GITHUB_USERNAME/shape-detective-ar@main/assets/img/detective_nabeeh.png",
+    "Alpha_Transparency": "1"
+   },
+   "created_at": "2026-12-15T17:30:00.000000Z",
+   "updated_at": "2026-12-15T17:30:00.000000Z",
+   "transform_scale_x": 1.5,
+   "transform_scale_y": 1.5,
+   "transform_scale_z": 1.5,
+   "visible": true,
+   "object_list_version_id": 521,
+   "behaviours": [
+    {
+     "id": 9100010,
+     "behaviour_list_id": 1,
+     "page_object_id": -700001500,
+     "source_page_object_id": -700001500,
+     "vars": {
+      "url": "https://YOUR_GITHUB_USERNAME.github.io/shape-detective-ar/training/index.html#home",
+      "target": "_blank"
+     },
+     "created_at": "2026-12-15T17:30:00.000000Z",
+     "updated_at": "2026-12-15T17:30:00.000000Z"
+    }
+   ]
+  },
+  {
+   "id": -700001600,
+   "object_list_id": 1,
+   "caption_tooltip": "speech_bubble.png",
+   "transform_pos_x": -2.3,
+   "transform_pos_y": 3.65,
+   "transform_pos_z": -0.3,
+   "transform_rot_x": 0.0,
+   "transform_rot_y": 0.25,
+   "transform_rot_z": 0.0,
+   "transform_rot_w": 0,
+   "transform_scale": 1,
+   "scene_template_transform": "",
+   "vars": {
+    "url": "https://cdn.jsdelivr.net/gh/YOUR_GITHUB_USERNAME/shape-detective-ar@main/assets/img/speech_bubble.png",
+    "Alpha_Transparency": "1"
+   },
+   "created_at": "2026-12-15T17:30:00.000000Z",
+   "updated_at": "2026-12-15T17:30:00.000000Z",
+   "transform_scale_x": 1.6,
+   "transform_scale_y": 1.6,
+   "transform_scale_z": 1.6,
+   "visible": true,
+   "object_list_version_id": 521,
+   "behaviours": [
+    {
+     "id": 9100011,
+     "behaviour_list_id": 1,
+     "page_object_id": -700001600,
+     "source_page_object_id": -700001600,
+     "vars": {
+      "url": "https://YOUR_GITHUB_USERNAME.github.io/shape-detective-ar/training/index.html#home",
+      "target": "_blank"
+     },
+     "created_at": "2026-12-15T17:30:00.000000Z",
+     "updated_at": "2026-12-15T17:30:00.000000Z"
+    }
+   ]
+  },
+  {
+   "id": -700001700,
+   "object_list_id": 2,
+   "caption_tooltip": "secret_box_locked.glb",
+   "transform_pos_x": 0.0,
+   "transform_pos_y": 0.0,
+   "transform_pos_z": 2.0,
+   "transform_rot_x": 0.0,
+   "transform_rot_y": 0.0,
+   "transform_rot_z": 0.0,
+   "transform_rot_w": 0,
+   "transform_scale": 1,
+   "scene_template_transform": "",
+   "vars": {
+    "url": "https://cdn.jsdelivr.net/gh/YOUR_GITHUB_USERNAME/shape-detective-ar@main/assets/models/secret_box_locked.glb"
+   },
+   "created_at": "2026-12-15T17:30:00.000000Z",
+   "updated_at": "2026-12-15T17:30:00.000000Z",
+   "transform_scale_x": 1.0,
+   "transform_scale_y": 1.0,
+   "transform_scale_z": 1.0,
+   "visible": true,
+   "object_list_version_id": 524,
+   "behaviours": [
+    {
+     "id": 9100012,
+     "behaviour_list_id": 7,
+     "page_object_id": -700001700,
+     "source_page_object_id": -700001700,
+     "vars": {
+      "Index": "0",
+      "Loop": "1",
+      "Stop_animation_on_last_frame": "1",
+      "Delay": "0"
+     },
+     "created_at": "2026-12-15T17:30:00.000000Z",
+     "updated_at": "2026-12-15T17:30:00.000000Z"
+    },
+    {
+     "id": 9100013,
+     "behaviour_list_id": 1,
+     "page_object_id": -700001700,
+     "source_page_object_id": -700001700,
+     "vars": {
+      "url": "https://YOUR_GITHUB_USERNAME.github.io/shape-detective-ar/training/index.html#box",
+      "target": "_blank"
+     },
+     "created_at": "2026-12-15T17:30:00.000000Z",
+     "updated_at": "2026-12-15T17:30:00.000000Z"
+    }
+   ]
+  },
+  {
+   "id": -700001800,
+   "object_list_id": 1,
+   "caption_tooltip": "secret_box_label.png",
+   "transform_pos_x": 0.0,
+   "transform_pos_y": 1.45,
+   "transform_pos_z": 2.0,
+   "transform_rot_x": 0.0,
+   "transform_rot_y": 0.0,
+   "transform_rot_z": 0.0,
+   "transform_rot_w": 0,
+   "transform_scale": 1,
+   "scene_template_transform": "",
+   "vars": {
+    "url": "https://cdn.jsdelivr.net/gh/YOUR_GITHUB_USERNAME/shape-detective-ar@main/assets/img/secret_box_label.png",
+    "Alpha_Transparency": "1"
+   },
+   "created_at": "2026-12-15T17:30:00.000000Z",
+   "updated_at": "2026-12-15T17:30:00.000000Z",
+   "transform_scale_x": 2.3,
+   "transform_scale_y": 2.3,
+   "transform_scale_z": 2.3,
+   "visible": true,
+   "object_list_version_id": 521,
+   "behaviours": [
+    {
+     "id": 9100014,
+     "behaviour_list_id": 1,
+     "page_object_id": -700001800,
+     "source_page_object_id": -700001800,
+     "vars": {
+      "url": "https://YOUR_GITHUB_USERNAME.github.io/shape-detective-ar/training/index.html#box",
+      "target": "_blank"
+     },
+     "created_at": "2026-12-15T17:30:00.000000Z",
+     "updated_at": "2026-12-15T17:30:00.000000Z"
+    }
+   ]
+  },
+  {
+   "id": -700001900,
+   "object_list_id": 1,
+   "caption_tooltip": "station1_floor_mat.png",
+   "transform_pos_x": -3.4,
+   "transform_pos_y": 0.012,
+   "transform_pos_z": 0.9,
+   "transform_rot_x": 4.712,
+   "transform_rot_y": 0.0,
+   "transform_rot_z": 0.0,
+   "transform_rot_w": 0,
+   "transform_scale": 1,
+   "scene_template_transform": "",
+   "vars": {
+    "url": "https://cdn.jsdelivr.net/gh/YOUR_GITHUB_USERNAME/shape-detective-ar@main/assets/img/station1_floor_mat.png",
+    "Alpha_Transparency": "1"
+   },
+   "created_at": "2026-12-15T17:30:00.000000Z",
+   "updated_at": "2026-12-15T17:30:00.000000Z",
+   "transform_scale_x": 2.4,
+   "transform_scale_y": 2.4,
+   "transform_scale_z": 2.4,
+   "visible": true,
+   "object_list_version_id": 521,
+   "behaviours": []
+  },
+  {
+   "id": -700002000,
+   "object_list_id": 1,
+   "caption_tooltip": "station1_board.png",
+   "transform_pos_x": -4.242,
+   "transform_pos_y": 1.567,
+   "transform_pos_z": 0.272,
+   "transform_rot_x": 0.0,
+   "transform_rot_y": 0.93,
+   "transform_rot_z": 0.0,
+   "transform_rot_w": 0,
+   "transform_scale": 1,
+   "scene_template_transform": "",
+   "vars": {
+    "url": "https://cdn.jsdelivr.net/gh/YOUR_GITHUB_USERNAME/shape-detective-ar@main/assets/img/station1_board.png",
+    "Alpha_Transparency": "1"
+   },
+   "created_at": "2026-12-15T17:30:00.000000Z",
+   "updated_at": "2026-12-15T17:30:00.000000Z",
+   "transform_scale_x": 2.0,
+   "transform_scale_y": 2.0,
+   "transform_scale_z": 2.0,
+   "visible": true,
+   "object_list_version_id": 521,
+   "behaviours": [
+    {
+     "id": 9100015,
+     "behaviour_list_id": 1,
+     "page_object_id": -700002000,
+     "source_page_object_id": -700002000,
+     "vars": {
+      "url": "https://YOUR_GITHUB_USERNAME.github.io/shape-detective-ar/training/index.html#case1",
+      "target": "_blank"
+     },
+     "created_at": "2026-12-15T17:30:00.000000Z",
+     "updated_at": "2026-12-15T17:30:00.000000Z"
+    }
+   ]
+  },
+  {
+   "id": -700002100,
+   "object_list_id": 1,
+   "caption_tooltip": "station1_start_button.png",
+   "transform_pos_x": -4.186,
+   "transform_pos_y": 0.55,
+   "transform_pos_z": 0.314,
+   "transform_rot_x": 0.0,
+   "transform_rot_y": 0.93,
+   "transform_rot_z": 0.0,
+   "transform_rot_w": 0,
+   "transform_scale": 1,
+   "scene_template_transform": "",
+   "vars": {
+    "url": "https://cdn.jsdelivr.net/gh/YOUR_GITHUB_USERNAME/shape-detective-ar@main/assets/img/station1_start_button.png",
+    "Alpha_Transparency": "1"
+   },
+   "created_at": "2026-12-15T17:30:00.000000Z",
+   "updated_at": "2026-12-15T17:30:00.000000Z",
+   "transform_scale_x": 1.1,
+   "transform_scale_y": 1.1,
+   "transform_scale_z": 1.1,
+   "visible": true,
+   "object_list_version_id": 521,
+   "behaviours": [
+    {
+     "id": 9100016,
+     "behaviour_list_id": 1,
+     "page_object_id": -700002100,
+     "source_page_object_id": -700002100,
+     "vars": {
+      "url": "https://YOUR_GITHUB_USERNAME.github.io/shape-detective-ar/training/index.html#case1",
+      "target": "_blank"
+     },
+     "created_at": "2026-12-15T17:30:00.000000Z",
+     "updated_at": "2026-12-15T17:30:00.000000Z"
+    }
+   ]
+  },
+  {
+   "id": -700002200,
+   "object_list_id": 2,
+   "caption_tooltip": "gold_clue_coin.glb",
+   "transform_pos_x": -4.242,
+   "transform_pos_y": 2.283,
+   "transform_pos_z": 0.272,
+   "transform_rot_x": 0.0,
+   "transform_rot_y": 0.93,
+   "transform_rot_z": 0.0,
+   "transform_rot_w": 0,
+   "transform_scale": 1,
+   "scene_template_transform": "",
+   "vars": {
+    "url": "https://cdn.jsdelivr.net/gh/YOUR_GITHUB_USERNAME/shape-detective-ar@main/assets/models/gold_clue_coin.glb"
+   },
+   "created_at": "2026-12-15T17:30:00.000000Z",
+   "updated_at": "2026-12-15T17:30:00.000000Z",
+   "transform_scale_x": 1.0,
+   "transform_scale_y": 1.0,
+   "transform_scale_z": 1.0,
+   "visible": true,
+   "object_list_version_id": 524,
+   "behaviours": [
+    {
+     "id": 9100017,
+     "behaviour_list_id": 7,
+     "page_object_id": -700002200,
+     "source_page_object_id": -700002200,
+     "vars": {
+      "Index": "0",
+      "Loop": "1",
+      "Stop_animation_on_last_frame": "1",
+      "Delay": "0"
+     },
+     "created_at": "2026-12-15T17:30:00.000000Z",
+     "updated_at": "2026-12-15T17:30:00.000000Z"
+    },
+    {
+     "id": 9100018,
+     "behaviour_list_id": 1,
+     "page_object_id": -700002200,
+     "source_page_object_id": -700002200,
+     "vars": {
+      "url": "https://YOUR_GITHUB_USERNAME.github.io/shape-detective-ar/training/index.html#case1",
+      "target": "_blank"
+     },
+     "created_at": "2026-12-15T17:30:00.000000Z",
+     "updated_at": "2026-12-15T17:30:00.000000Z"
+    }
+   ]
+  },
+  {
+   "id": -700002300,
+   "object_list_id": 1,
+   "caption_tooltip": "station2_floor_mat.png",
+   "transform_pos_x": -2.8,
+   "transform_pos_y": 0.012,
+   "transform_pos_z": -3.0,
+   "transform_rot_x": 4.712,
+   "transform_rot_y": 0.0,
+   "transform_rot_z": 0.0,
+   "transform_rot_w": 0,
+   "transform_scale": 1,
+   "scene_template_transform": "",
+   "vars": {
+    "url": "https://cdn.jsdelivr.net/gh/YOUR_GITHUB_USERNAME/shape-detective-ar@main/assets/img/station2_floor_mat.png",
+    "Alpha_Transparency": "1"
+   },
+   "created_at": "2026-12-15T17:30:00.000000Z",
+   "updated_at": "2026-12-15T17:30:00.000000Z",
+   "transform_scale_x": 2.4,
+   "transform_scale_y": 2.4,
+   "transform_scale_z": 2.4,
+   "visible": true,
+   "object_list_version_id": 521,
+   "behaviours": []
+  },
+  {
+   "id": -700002400,
+   "object_list_id": 1,
+   "caption_tooltip": "station2_board.png",
+   "transform_pos_x": -3.11,
+   "transform_pos_y": 1.567,
+   "transform_pos_z": -4.003,
+   "transform_rot_x": 0.0,
+   "transform_rot_y": 0.3,
+   "transform_rot_z": 0.0,
+   "transform_rot_w": 0,
+   "transform_scale": 1,
+   "scene_template_transform": "",
+   "vars": {
+    "url": "https://cdn.jsdelivr.net/gh/YOUR_GITHUB_USERNAME/shape-detective-ar@main/assets/img/station2_board.png",
+    "Alpha_Transparency": "1"
+   },
+   "created_at": "2026-12-15T17:30:00.000000Z",
+   "updated_at": "2026-12-15T17:30:00.000000Z",
+   "transform_scale_x": 2.0,
+   "transform_scale_y": 2.0,
+   "transform_scale_z": 2.0,
+   "visible": true,
+   "object_list_version_id": 521,
+   "behaviours": [
+    {
+     "id": 9100019,
+     "behaviour_list_id": 1,
+     "page_object_id": -700002400,
+     "source_page_object_id": -700002400,
+     "vars": {
+      "url": "https://YOUR_GITHUB_USERNAME.github.io/shape-detective-ar/training/index.html#case2",
+      "target": "_blank"
+     },
+     "created_at": "2026-12-15T17:30:00.000000Z",
+     "updated_at": "2026-12-15T17:30:00.000000Z"
+    }
+   ]
+  },
+  {
+   "id": -700002500,
+   "object_list_id": 1,
+   "caption_tooltip": "station2_start_button.png",
+   "transform_pos_x": -3.09,
+   "transform_pos_y": 0.55,
+   "transform_pos_z": -3.936,
+   "transform_rot_x": 0.0,
+   "transform_rot_y": 0.3,
+   "transform_rot_z": 0.0,
+   "transform_rot_w": 0,
+   "transform_scale": 1,
+   "scene_template_transform": "",
+   "vars": {
+    "url": "https://cdn.jsdelivr.net/gh/YOUR_GITHUB_USERNAME/shape-detective-ar@main/assets/img/station2_start_button.png",
+    "Alpha_Transparency": "1"
+   },
+   "created_at": "2026-12-15T17:30:00.000000Z",
+   "updated_at": "2026-12-15T17:30:00.000000Z",
+   "transform_scale_x": 1.1,
+   "transform_scale_y": 1.1,
+   "transform_scale_z": 1.1,
+   "visible": true,
+   "object_list_version_id": 521,
+   "behaviours": [
+    {
+     "id": 9100020,
+     "behaviour_list_id": 1,
+     "page_object_id": -700002500,
+     "source_page_object_id": -700002500,
+     "vars": {
+      "url": "https://YOUR_GITHUB_USERNAME.github.io/shape-detective-ar/training/index.html#case2",
+      "target": "_blank"
+     },
+     "created_at": "2026-12-15T17:30:00.000000Z",
+     "updated_at": "2026-12-15T17:30:00.000000Z"
+    }
+   ]
+  },
+  {
+   "id": -700002600,
+   "object_list_id": 2,
+   "caption_tooltip": "gold_clue_coin.glb",
+   "transform_pos_x": -3.11,
+   "transform_pos_y": 2.283,
+   "transform_pos_z": -4.003,
+   "transform_rot_x": 0.0,
+   "transform_rot_y": 0.3,
+   "transform_rot_z": 0.0,
+   "transform_rot_w": 0,
+   "transform_scale": 1,
+   "scene_template_transform": "",
+   "vars": {
+    "url": "https://cdn.jsdelivr.net/gh/YOUR_GITHUB_USERNAME/shape-detective-ar@main/assets/models/gold_clue_coin.glb"
+   },
+   "created_at": "2026-12-15T17:30:00.000000Z",
+   "updated_at": "2026-12-15T17:30:00.000000Z",
+   "transform_scale_x": 1.0,
+   "transform_scale_y": 1.0,
+   "transform_scale_z": 1.0,
+   "visible": true,
+   "object_list_version_id": 524,
+   "behaviours": [
+    {
+     "id": 9100021,
+     "behaviour_list_id": 7,
+     "page_object_id": -700002600,
+     "source_page_object_id": -700002600,
+     "vars": {
+      "Index": "0",
+      "Loop": "1",
+      "Stop_animation_on_last_frame": "1",
+      "Delay": "0"
+     },
+     "created_at": "2026-12-15T17:30:00.000000Z",
+     "updated_at": "2026-12-15T17:30:00.000000Z"
+    },
+    {
+     "id": 9100022,
+     "behaviour_list_id": 1,
+     "page_object_id": -700002600,
+     "source_page_object_id": -700002600,
+     "vars": {
+      "url": "https://YOUR_GITHUB_USERNAME.github.io/shape-detective-ar/training/index.html#case2",
+      "target": "_blank"
+     },
+     "created_at": "2026-12-15T17:30:00.000000Z",
+     "updated_at": "2026-12-15T17:30:00.000000Z"
+    }
+   ]
+  },
+  {
+   "id": -700002700,
+   "object_list_id": 1,
+   "caption_tooltip": "station3_floor_mat.png",
+   "transform_pos_x": 0.0,
+   "transform_pos_y": 0.012,
+   "transform_pos_z": -3.2,
+   "transform_rot_x": 4.712,
+   "transform_rot_y": 0.0,
+   "transform_rot_z": 0.0,
+   "transform_rot_w": 0,
+   "transform_scale": 1,
+   "scene_template_transform": "",
+   "vars": {
+    "url": "https://cdn.jsdelivr.net/gh/YOUR_GITHUB_USERNAME/shape-detective-ar@main/assets/img/station3_floor_mat.png",
+    "Alpha_Transparency": "1"
+   },
+   "created_at": "2026-12-15T17:30:00.000000Z",
+   "updated_at": "2026-12-15T17:30:00.000000Z",
+   "transform_scale_x": 2.8,
+   "transform_scale_y": 2.8,
+   "transform_scale_z": 2.8,
+   "visible": true,
+   "object_list_version_id": 521,
+   "behaviours": []
+  },
+  {
+   "id": -700002800,
+   "object_list_id": 1,
+   "caption_tooltip": "station3_board.png",
+   "transform_pos_x": 0.0,
+   "transform_pos_y": 1.567,
+   "transform_pos_z": -4.25,
+   "transform_rot_x": 0.0,
+   "transform_rot_y": 0.0,
+   "transform_rot_z": 0.0,
+   "transform_rot_w": 0,
+   "transform_scale": 1,
+   "scene_template_transform": "",
+   "vars": {
+    "url": "https://cdn.jsdelivr.net/gh/YOUR_GITHUB_USERNAME/shape-detective-ar@main/assets/img/station3_board.png",
+    "Alpha_Transparency": "1"
+   },
+   "created_at": "2026-12-15T17:30:00.000000Z",
+   "updated_at": "2026-12-15T17:30:00.000000Z",
+   "transform_scale_x": 2.0,
+   "transform_scale_y": 2.0,
+   "transform_scale_z": 2.0,
+   "visible": true,
+   "object_list_version_id": 521,
+   "behaviours": [
+    {
+     "id": 9100023,
+     "behaviour_list_id": 1,
+     "page_object_id": -700002800,
+     "source_page_object_id": -700002800,
+     "vars": {
+      "url": "https://YOUR_GITHUB_USERNAME.github.io/shape-detective-ar/training/index.html#case3",
+      "target": "_blank"
+     },
+     "created_at": "2026-12-15T17:30:00.000000Z",
+     "updated_at": "2026-12-15T17:30:00.000000Z"
+    }
+   ]
+  },
+  {
+   "id": -700002900,
+   "object_list_id": 1,
+   "caption_tooltip": "station3_start_button.png",
+   "transform_pos_x": 0.0,
+   "transform_pos_y": 0.55,
+   "transform_pos_z": -4.18,
+   "transform_rot_x": 0.0,
+   "transform_rot_y": 0.0,
+   "transform_rot_z": 0.0,
+   "transform_rot_w": 0,
+   "transform_scale": 1,
+   "scene_template_transform": "",
+   "vars": {
+    "url": "https://cdn.jsdelivr.net/gh/YOUR_GITHUB_USERNAME/shape-detective-ar@main/assets/img/station3_start_button.png",
+    "Alpha_Transparency": "1"
+   },
+   "created_at": "2026-12-15T17:30:00.000000Z",
+   "updated_at": "2026-12-15T17:30:00.000000Z",
+   "transform_scale_x": 1.1,
+   "transform_scale_y": 1.1,
+   "transform_scale_z": 1.1,
+   "visible": true,
+   "object_list_version_id": 521,
+   "behaviours": [
+    {
+     "id": 9100024,
+     "behaviour_list_id": 1,
+     "page_object_id": -700002900,
+     "source_page_object_id": -700002900,
+     "vars": {
+      "url": "https://YOUR_GITHUB_USERNAME.github.io/shape-detective-ar/training/index.html#case3",
+      "target": "_blank"
+     },
+     "created_at": "2026-12-15T17:30:00.000000Z",
+     "updated_at": "2026-12-15T17:30:00.000000Z"
+    }
+   ]
+  },
+  {
+   "id": -700003000,
+   "object_list_id": 2,
+   "caption_tooltip": "gold_clue_coin.glb",
+   "transform_pos_x": 0.0,
+   "transform_pos_y": 2.283,
+   "transform_pos_z": -4.25,
+   "transform_rot_x": 0.0,
+   "transform_rot_y": 0.0,
+   "transform_rot_z": 0.0,
+   "transform_rot_w": 0,
+   "transform_scale": 1,
+   "scene_template_transform": "",
+   "vars": {
+    "url": "https://cdn.jsdelivr.net/gh/YOUR_GITHUB_USERNAME/shape-detective-ar@main/assets/models/gold_clue_coin.glb"
+   },
+   "created_at": "2026-12-15T17:30:00.000000Z",
+   "updated_at": "2026-12-15T17:30:00.000000Z",
+   "transform_scale_x": 1.0,
+   "transform_scale_y": 1.0,
+   "transform_scale_z": 1.0,
+   "visible": true,
+   "object_list_version_id": 524,
+   "behaviours": [
+    {
+     "id": 9100025,
+     "behaviour_list_id": 7,
+     "page_object_id": -700003000,
+     "source_page_object_id": -700003000,
+     "vars": {
+      "Index": "0",
+      "Loop": "1",
+      "Stop_animation_on_last_frame": "1",
+      "Delay": "0"
+     },
+     "created_at": "2026-12-15T17:30:00.000000Z",
+     "updated_at": "2026-12-15T17:30:00.000000Z"
+    },
+    {
+     "id": 9100026,
+     "behaviour_list_id": 1,
+     "page_object_id": -700003000,
+     "source_page_object_id": -700003000,
+     "vars": {
+      "url": "https://YOUR_GITHUB_USERNAME.github.io/shape-detective-ar/training/index.html#case3",
+      "target": "_blank"
+     },
+     "created_at": "2026-12-15T17:30:00.000000Z",
+     "updated_at": "2026-12-15T17:30:00.000000Z"
+    }
+   ]
+  },
+  {
+   "id": -700003100,
+   "object_list_id": 1,
+   "caption_tooltip": "station4_floor_mat.png",
+   "transform_pos_x": 2.8,
+   "transform_pos_y": 0.012,
+   "transform_pos_z": -3.0,
+   "transform_rot_x": 4.712,
+   "transform_rot_y": 0.0,
+   "transform_rot_z": 0.0,
+   "transform_rot_w": 0,
+   "transform_scale": 1,
+   "scene_template_transform": "",
+   "vars": {
+    "url": "https://cdn.jsdelivr.net/gh/YOUR_GITHUB_USERNAME/shape-detective-ar@main/assets/img/station4_floor_mat.png",
+    "Alpha_Transparency": "1"
+   },
+   "created_at": "2026-12-15T17:30:00.000000Z",
+   "updated_at": "2026-12-15T17:30:00.000000Z",
+   "transform_scale_x": 2.4,
+   "transform_scale_y": 2.4,
+   "transform_scale_z": 2.4,
+   "visible": true,
+   "object_list_version_id": 521,
+   "behaviours": []
+  },
+  {
+   "id": -700003200,
+   "object_list_id": 1,
+   "caption_tooltip": "station4_board.png",
+   "transform_pos_x": 3.11,
+   "transform_pos_y": 1.567,
+   "transform_pos_z": -4.003,
+   "transform_rot_x": 0.0,
+   "transform_rot_y": -0.3,
+   "transform_rot_z": 0.0,
+   "transform_rot_w": 0,
+   "transform_scale": 1,
+   "scene_template_transform": "",
+   "vars": {
+    "url": "https://cdn.jsdelivr.net/gh/YOUR_GITHUB_USERNAME/shape-detective-ar@main/assets/img/station4_board.png",
+    "Alpha_Transparency": "1"
+   },
+   "created_at": "2026-12-15T17:30:00.000000Z",
+   "updated_at": "2026-12-15T17:30:00.000000Z",
+   "transform_scale_x": 2.0,
+   "transform_scale_y": 2.0,
+   "transform_scale_z": 2.0,
+   "visible": true,
+   "object_list_version_id": 521,
+   "behaviours": [
+    {
+     "id": 9100027,
+     "behaviour_list_id": 1,
+     "page_object_id": -700003200,
+     "source_page_object_id": -700003200,
+     "vars": {
+      "url": "https://YOUR_GITHUB_USERNAME.github.io/shape-detective-ar/training/index.html#case4",
+      "target": "_blank"
+     },
+     "created_at": "2026-12-15T17:30:00.000000Z",
+     "updated_at": "2026-12-15T17:30:00.000000Z"
+    }
+   ]
+  },
+  {
+   "id": -700003300,
+   "object_list_id": 1,
+   "caption_tooltip": "station4_start_button.png",
+   "transform_pos_x": 3.09,
+   "transform_pos_y": 0.55,
+   "transform_pos_z": -3.936,
+   "transform_rot_x": 0.0,
+   "transform_rot_y": -0.3,
+   "transform_rot_z": 0.0,
+   "transform_rot_w": 0,
+   "transform_scale": 1,
+   "scene_template_transform": "",
+   "vars": {
+    "url": "https://cdn.jsdelivr.net/gh/YOUR_GITHUB_USERNAME/shape-detective-ar@main/assets/img/station4_start_button.png",
+    "Alpha_Transparency": "1"
+   },
+   "created_at": "2026-12-15T17:30:00.000000Z",
+   "updated_at": "2026-12-15T17:30:00.000000Z",
+   "transform_scale_x": 1.1,
+   "transform_scale_y": 1.1,
+   "transform_scale_z": 1.1,
+   "visible": true,
+   "object_list_version_id": 521,
+   "behaviours": [
+    {
+     "id": 9100028,
+     "behaviour_list_id": 1,
+     "page_object_id": -700003300,
+     "source_page_object_id": -700003300,
+     "vars": {
+      "url": "https://YOUR_GITHUB_USERNAME.github.io/shape-detective-ar/training/index.html#case4",
+      "target": "_blank"
+     },
+     "created_at": "2026-12-15T17:30:00.000000Z",
+     "updated_at": "2026-12-15T17:30:00.000000Z"
+    }
+   ]
+  },
+  {
+   "id": -700003400,
+   "object_list_id": 2,
+   "caption_tooltip": "gold_clue_coin.glb",
+   "transform_pos_x": 3.11,
+   "transform_pos_y": 2.283,
+   "transform_pos_z": -4.003,
+   "transform_rot_x": 0.0,
+   "transform_rot_y": -0.3,
+   "transform_rot_z": 0.0,
+   "transform_rot_w": 0,
+   "transform_scale": 1,
+   "scene_template_transform": "",
+   "vars": {
+    "url": "https://cdn.jsdelivr.net/gh/YOUR_GITHUB_USERNAME/shape-detective-ar@main/assets/models/gold_clue_coin.glb"
+   },
+   "created_at": "2026-12-15T17:30:00.000000Z",
+   "updated_at": "2026-12-15T17:30:00.000000Z",
+   "transform_scale_x": 1.0,
+   "transform_scale_y": 1.0,
+   "transform_scale_z": 1.0,
+   "visible": true,
+   "object_list_version_id": 524,
+   "behaviours": [
+    {
+     "id": 9100029,
+     "behaviour_list_id": 7,
+     "page_object_id": -700003400,
+     "source_page_object_id": -700003400,
+     "vars": {
+      "Index": "0",
+      "Loop": "1",
+      "Stop_animation_on_last_frame": "1",
+      "Delay": "0"
+     },
+     "created_at": "2026-12-15T17:30:00.000000Z",
+     "updated_at": "2026-12-15T17:30:00.000000Z"
+    },
+    {
+     "id": 9100030,
+     "behaviour_list_id": 1,
+     "page_object_id": -700003400,
+     "source_page_object_id": -700003400,
+     "vars": {
+      "url": "https://YOUR_GITHUB_USERNAME.github.io/shape-detective-ar/training/index.html#case4",
+      "target": "_blank"
+     },
+     "created_at": "2026-12-15T17:30:00.000000Z",
+     "updated_at": "2026-12-15T17:30:00.000000Z"
+    }
+   ]
+  },
+  {
+   "id": -700003500,
+   "object_list_id": 1,
+   "caption_tooltip": "station5_floor_mat.png",
+   "transform_pos_x": 3.4,
+   "transform_pos_y": 0.012,
+   "transform_pos_z": 0.9,
+   "transform_rot_x": 4.712,
+   "transform_rot_y": 0.0,
+   "transform_rot_z": 0.0,
+   "transform_rot_w": 0,
+   "transform_scale": 1,
+   "scene_template_transform": "",
+   "vars": {
+    "url": "https://cdn.jsdelivr.net/gh/YOUR_GITHUB_USERNAME/shape-detective-ar@main/assets/img/station5_floor_mat.png",
+    "Alpha_Transparency": "1"
+   },
+   "created_at": "2026-12-15T17:30:00.000000Z",
+   "updated_at": "2026-12-15T17:30:00.000000Z",
+   "transform_scale_x": 2.4,
+   "transform_scale_y": 2.4,
+   "transform_scale_z": 2.4,
+   "visible": true,
+   "object_list_version_id": 521,
+   "behaviours": []
+  },
+  {
+   "id": -700003600,
+   "object_list_id": 1,
+   "caption_tooltip": "station5_board.png",
+   "transform_pos_x": 4.242,
+   "transform_pos_y": 1.567,
+   "transform_pos_z": 0.272,
+   "transform_rot_x": 0.0,
+   "transform_rot_y": -0.93,
+   "transform_rot_z": 0.0,
+   "transform_rot_w": 0,
+   "transform_scale": 1,
+   "scene_template_transform": "",
+   "vars": {
+    "url": "https://cdn.jsdelivr.net/gh/YOUR_GITHUB_USERNAME/shape-detective-ar@main/assets/img/station5_board.png",
+    "Alpha_Transparency": "1"
+   },
+   "created_at": "2026-12-15T17:30:00.000000Z",
+   "updated_at": "2026-12-15T17:30:00.000000Z",
+   "transform_scale_x": 2.0,
+   "transform_scale_y": 2.0,
+   "transform_scale_z": 2.0,
+   "visible": true,
+   "object_list_version_id": 521,
+   "behaviours": [
+    {
+     "id": 9100031,
+     "behaviour_list_id": 1,
+     "page_object_id": -700003600,
+     "source_page_object_id": -700003600,
+     "vars": {
+      "url": "https://YOUR_GITHUB_USERNAME.github.io/shape-detective-ar/training/index.html#case5",
+      "target": "_blank"
+     },
+     "created_at": "2026-12-15T17:30:00.000000Z",
+     "updated_at": "2026-12-15T17:30:00.000000Z"
+    }
+   ]
+  },
+  {
+   "id": -700003700,
+   "object_list_id": 1,
+   "caption_tooltip": "station5_start_button.png",
+   "transform_pos_x": 4.186,
+   "transform_pos_y": 0.55,
+   "transform_pos_z": 0.314,
+   "transform_rot_x": 0.0,
+   "transform_rot_y": -0.93,
+   "transform_rot_z": 0.0,
+   "transform_rot_w": 0,
+   "transform_scale": 1,
+   "scene_template_transform": "",
+   "vars": {
+    "url": "https://cdn.jsdelivr.net/gh/YOUR_GITHUB_USERNAME/shape-detective-ar@main/assets/img/station5_start_button.png",
+    "Alpha_Transparency": "1"
+   },
+   "created_at": "2026-12-15T17:30:00.000000Z",
+   "updated_at": "2026-12-15T17:30:00.000000Z",
+   "transform_scale_x": 1.1,
+   "transform_scale_y": 1.1,
+   "transform_scale_z": 1.1,
+   "visible": true,
+   "object_list_version_id": 521,
+   "behaviours": [
+    {
+     "id": 9100032,
+     "behaviour_list_id": 1,
+     "page_object_id": -700003700,
+     "source_page_object_id": -700003700,
+     "vars": {
+      "url": "https://YOUR_GITHUB_USERNAME.github.io/shape-detective-ar/training/index.html#case5",
+      "target": "_blank"
+     },
+     "created_at": "2026-12-15T17:30:00.000000Z",
+     "updated_at": "2026-12-15T17:30:00.000000Z"
+    }
+   ]
+  },
+  {
+   "id": -700003800,
+   "object_list_id": 2,
+   "caption_tooltip": "gold_clue_coin.glb",
+   "transform_pos_x": 4.242,
+   "transform_pos_y": 2.283,
+   "transform_pos_z": 0.272,
+   "transform_rot_x": 0.0,
+   "transform_rot_y": -0.93,
+   "transform_rot_z": 0.0,
+   "transform_rot_w": 0,
+   "transform_scale": 1,
+   "scene_template_transform": "",
+   "vars": {
+    "url": "https://cdn.jsdelivr.net/gh/YOUR_GITHUB_USERNAME/shape-detective-ar@main/assets/models/gold_clue_coin.glb"
+   },
+   "created_at": "2026-12-15T17:30:00.000000Z",
+   "updated_at": "2026-12-15T17:30:00.000000Z",
+   "transform_scale_x": 1.0,
+   "transform_scale_y": 1.0,
+   "transform_scale_z": 1.0,
+   "visible": true,
+   "object_list_version_id": 524,
+   "behaviours": [
+    {
+     "id": 9100033,
+     "behaviour_list_id": 7,
+     "page_object_id": -700003800,
+     "source_page_object_id": -700003800,
+     "vars": {
+      "Index": "0",
+      "Loop": "1",
+      "Stop_animation_on_last_frame": "1",
+      "Delay": "0"
+     },
+     "created_at": "2026-12-15T17:30:00.000000Z",
+     "updated_at": "2026-12-15T17:30:00.000000Z"
+    },
+    {
+     "id": 9100034,
+     "behaviour_list_id": 1,
+     "page_object_id": -700003800,
+     "source_page_object_id": -700003800,
+     "vars": {
+      "url": "https://YOUR_GITHUB_USERNAME.github.io/shape-detective-ar/training/index.html#case5",
+      "target": "_blank"
+     },
+     "created_at": "2026-12-15T17:30:00.000000Z",
+     "updated_at": "2026-12-15T17:30:00.000000Z"
+    }
+   ]
+  },
+  {
+   "id": -700003900,
+   "object_list_id": 2,
+   "caption_tooltip": "st1_triangle_sides_vertices.glb",
+   "transform_pos_x": -3.849,
+   "transform_pos_y": 0.01,
+   "transform_pos_z": 1.251,
+   "transform_rot_x": 0.0,
+   "transform_rot_y": 0.93,
+   "transform_rot_z": 0.0,
+   "transform_rot_w": 0,
+   "transform_scale": 1,
+   "scene_template_transform": "",
+   "vars": {
+    "url": "https://cdn.jsdelivr.net/gh/YOUR_GITHUB_USERNAME/shape-detective-ar@main/assets/models/st1_triangle_sides_vertices.glb"
+   },
+   "created_at": "2026-12-15T17:30:00.000000Z",
+   "updated_at": "2026-12-15T17:30:00.000000Z",
+   "transform_scale_x": 1.1,
+   "transform_scale_y": 1.1,
+   "transform_scale_z": 1.1,
+   "visible": true,
+   "object_list_version_id": 524,
+   "behaviours": [
+    {
+     "id": 9100035,
+     "behaviour_list_id": 7,
+     "page_object_id": -700003900,
+     "source_page_object_id": -700003900,
+     "vars": {
+      "Index": "0",
+      "Loop": "1",
+      "Stop_animation_on_last_frame": "1",
+      "Delay": "0"
+     },
+     "created_at": "2026-12-15T17:30:00.000000Z",
+     "updated_at": "2026-12-15T17:30:00.000000Z"
+    },
+    {
+     "id": 9100036,
+     "behaviour_list_id": 1,
+     "page_object_id": -700003900,
+     "source_page_object_id": -700003900,
+     "vars": {
+      "url": "https://YOUR_GITHUB_USERNAME.github.io/shape-detective-ar/training/index.html#case1",
+      "target": "_blank"
+     },
+     "created_at": "2026-12-15T17:30:00.000000Z",
+     "updated_at": "2026-12-15T17:30:00.000000Z"
+    }
+   ]
+  },
+  {
+   "id": -700004000,
+   "object_list_id": 2,
+   "caption_tooltip": "st1_square_sides_vertices.glb",
+   "transform_pos_x": -3.191,
+   "transform_pos_y": 0.01,
+   "transform_pos_z": 0.369,
+   "transform_rot_x": 0.0,
+   "transform_rot_y": 0.93,
+   "transform_rot_z": 0.0,
+   "transform_rot_w": 0,
+   "transform_scale": 1,
+   "scene_template_transform": "",
+   "vars": {
+    "url": "https://cdn.jsdelivr.net/gh/YOUR_GITHUB_USERNAME/shape-detective-ar@main/assets/models/st1_square_sides_vertices.glb"
+   },
+   "created_at": "2026-12-15T17:30:00.000000Z",
+   "updated_at": "2026-12-15T17:30:00.000000Z",
+   "transform_scale_x": 1.1,
+   "transform_scale_y": 1.1,
+   "transform_scale_z": 1.1,
+   "visible": true,
+   "object_list_version_id": 524,
+   "behaviours": [
+    {
+     "id": 9100037,
+     "behaviour_list_id": 7,
+     "page_object_id": -700004000,
+     "source_page_object_id": -700004000,
+     "vars": {
+      "Index": "0",
+      "Loop": "1",
+      "Stop_animation_on_last_frame": "1",
+      "Delay": "0"
+     },
+     "created_at": "2026-12-15T17:30:00.000000Z",
+     "updated_at": "2026-12-15T17:30:00.000000Z"
+    },
+    {
+     "id": 9100038,
+     "behaviour_list_id": 1,
+     "page_object_id": -700004000,
+     "source_page_object_id": -700004000,
+     "vars": {
+      "url": "https://YOUR_GITHUB_USERNAME.github.io/shape-detective-ar/training/index.html#case1",
+      "target": "_blank"
+     },
+     "created_at": "2026-12-15T17:30:00.000000Z",
+     "updated_at": "2026-12-15T17:30:00.000000Z"
+    }
+   ]
+  },
+  {
+   "id": -700004100,
+   "object_list_id": 1,
+   "caption_tooltip": "tag_triangle_info.png",
+   "transform_pos_x": -3.306,
+   "transform_pos_y": 0.22,
+   "transform_pos_z": 1.694,
+   "transform_rot_x": 0.0,
+   "transform_rot_y": 0.93,
+   "transform_rot_z": 0.0,
+   "transform_rot_w": 0,
+   "transform_scale": 1,
+   "scene_template_transform": "",
+   "vars": {
+    "url": "https://cdn.jsdelivr.net/gh/YOUR_GITHUB_USERNAME/shape-detective-ar@main/assets/img/tag_triangle_info.png",
+    "Alpha_Transparency": "1"
+   },
+   "created_at": "2026-12-15T17:30:00.000000Z",
+   "updated_at": "2026-12-15T17:30:00.000000Z",
+   "transform_scale_x": 1.05,
+   "transform_scale_y": 1.05,
+   "transform_scale_z": 1.05,
+   "visible": true,
+   "object_list_version_id": 521,
+   "behaviours": [
+    {
+     "id": 9100039,
+     "behaviour_list_id": 1,
+     "page_object_id": -700004100,
+     "source_page_object_id": -700004100,
+     "vars": {
+      "url": "https://YOUR_GITHUB_USERNAME.github.io/shape-detective-ar/training/index.html#case1",
+      "target": "_blank"
+     },
+     "created_at": "2026-12-15T17:30:00.000000Z",
+     "updated_at": "2026-12-15T17:30:00.000000Z"
+    }
+   ]
+  },
+  {
+   "id": -700004200,
+   "object_list_id": 1,
+   "caption_tooltip": "tag_square_info.png",
+   "transform_pos_x": -2.612,
+   "transform_pos_y": 0.22,
+   "transform_pos_z": 0.764,
+   "transform_rot_x": 0.0,
+   "transform_rot_y": 0.93,
+   "transform_rot_z": 0.0,
+   "transform_rot_w": 0,
+   "transform_scale": 1,
+   "scene_template_transform": "",
+   "vars": {
+    "url": "https://cdn.jsdelivr.net/gh/YOUR_GITHUB_USERNAME/shape-detective-ar@main/assets/img/tag_square_info.png",
+    "Alpha_Transparency": "1"
+   },
+   "created_at": "2026-12-15T17:30:00.000000Z",
+   "updated_at": "2026-12-15T17:30:00.000000Z",
+   "transform_scale_x": 1.05,
+   "transform_scale_y": 1.05,
+   "transform_scale_z": 1.05,
+   "visible": true,
+   "object_list_version_id": 521,
+   "behaviours": [
+    {
+     "id": 9100040,
+     "behaviour_list_id": 1,
+     "page_object_id": -700004200,
+     "source_page_object_id": -700004200,
+     "vars": {
+      "url": "https://YOUR_GITHUB_USERNAME.github.io/shape-detective-ar/training/index.html#case1",
+      "target": "_blank"
+     },
+     "created_at": "2026-12-15T17:30:00.000000Z",
+     "updated_at": "2026-12-15T17:30:00.000000Z"
+    }
+   ]
+  },
+  {
+   "id": -700004300,
+   "object_list_id": 1,
+   "caption_tooltip": "tag_side_green.png",
+   "transform_pos_x": -4.168,
+   "transform_pos_y": 0.62,
+   "transform_pos_z": 1.762,
+   "transform_rot_x": 0.0,
+   "transform_rot_y": 0.93,
+   "transform_rot_z": 0.0,
+   "transform_rot_w": 0,
+   "transform_scale": 1,
+   "scene_template_transform": "",
+   "vars": {
+    "url": "https://cdn.jsdelivr.net/gh/YOUR_GITHUB_USERNAME/shape-detective-ar@main/assets/img/tag_side_green.png",
+    "Alpha_Transparency": "1"
+   },
+   "created_at": "2026-12-15T17:30:00.000000Z",
+   "updated_at": "2026-12-15T17:30:00.000000Z",
+   "transform_scale_x": 0.38,
+   "transform_scale_y": 0.38,
+   "transform_scale_z": 0.38,
+   "visible": true,
+   "object_list_version_id": 521,
+   "behaviours": [
+    {
+     "id": 9100041,
+     "behaviour_list_id": 1,
+     "page_object_id": -700004300,
+     "source_page_object_id": -700004300,
+     "vars": {
+      "url": "https://YOUR_GITHUB_USERNAME.github.io/shape-detective-ar/training/index.html#case1",
+      "target": "_blank"
+     },
+     "created_at": "2026-12-15T17:30:00.000000Z",
+     "updated_at": "2026-12-15T17:30:00.000000Z"
+    }
+   ]
+  },
+  {
+   "id": -700004400,
+   "object_list_id": 1,
+   "caption_tooltip": "tag_vertex_gold.png",
+   "transform_pos_x": -3.809,
+   "transform_pos_y": 1.3,
+   "transform_pos_z": 1.281,
+   "transform_rot_x": 0.0,
+   "transform_rot_y": 0.93,
+   "transform_rot_z": 0.0,
+   "transform_rot_w": 0,
+   "transform_scale": 1,
+   "scene_template_transform": "",
+   "vars": {
+    "url": "https://cdn.jsdelivr.net/gh/YOUR_GITHUB_USERNAME/shape-detective-ar@main/assets/img/tag_vertex_gold.png",
+    "Alpha_Transparency": "1"
+   },
+   "created_at": "2026-12-15T17:30:00.000000Z",
+   "updated_at": "2026-12-15T17:30:00.000000Z",
+   "transform_scale_x": 0.38,
+   "transform_scale_y": 0.38,
+   "transform_scale_z": 0.38,
+   "visible": true,
+   "object_list_version_id": 521,
+   "behaviours": [
+    {
+     "id": 9100042,
+     "behaviour_list_id": 1,
+     "page_object_id": -700004400,
+     "source_page_object_id": -700004400,
+     "vars": {
+      "url": "https://YOUR_GITHUB_USERNAME.github.io/shape-detective-ar/training/index.html#case1",
+      "target": "_blank"
+     },
+     "created_at": "2026-12-15T17:30:00.000000Z",
+     "updated_at": "2026-12-15T17:30:00.000000Z"
+    }
+   ]
+  },
+  {
+   "id": -700004500,
+   "object_list_id": 2,
+   "caption_tooltip": "st2_flat_circle.glb",
+   "transform_pos_x": -3.663,
+   "transform_pos_y": 0.01,
+   "transform_pos_z": -3.152,
+   "transform_rot_x": 0.0,
+   "transform_rot_y": 0.3,
+   "transform_rot_z": 0.0,
+   "transform_rot_w": 0,
+   "transform_scale": 1,
+   "scene_template_transform": "",
+   "vars": {
+    "url": "https://cdn.jsdelivr.net/gh/YOUR_GITHUB_USERNAME/shape-detective-ar@main/assets/models/st2_flat_circle.glb"
+   },
+   "created_at": "2026-12-15T17:30:00.000000Z",
+   "updated_at": "2026-12-15T17:30:00.000000Z",
+   "transform_scale_x": 0.85,
+   "transform_scale_y": 0.85,
+   "transform_scale_z": 0.85,
+   "visible": true,
+   "object_list_version_id": 524,
+   "behaviours": [
+    {
+     "id": 9100043,
+     "behaviour_list_id": 7,
+     "page_object_id": -700004500,
+     "source_page_object_id": -700004500,
+     "vars": {
+      "Index": "0",
+      "Loop": "1",
+      "Stop_animation_on_last_frame": "1",
+      "Delay": "0"
+     },
+     "created_at": "2026-12-15T17:30:00.000000Z",
+     "updated_at": "2026-12-15T17:30:00.000000Z"
+    },
+    {
+     "id": 9100044,
+     "behaviour_list_id": 1,
+     "page_object_id": -700004500,
+     "source_page_object_id": -700004500,
+     "vars": {
+      "url": "https://YOUR_GITHUB_USERNAME.github.io/shape-detective-ar/training/index.html#case2",
+      "target": "_blank"
+     },
+     "created_at": "2026-12-15T17:30:00.000000Z",
+     "updated_at": "2026-12-15T17:30:00.000000Z"
+    }
+   ]
+  },
+  {
+   "id": -700004600,
+   "object_list_id": 2,
+   "caption_tooltip": "solid_sphere_purple.glb",
+   "transform_pos_x": -3.442,
+   "transform_pos_y": 0.01,
+   "transform_pos_z": -2.435,
+   "transform_rot_x": 0.0,
+   "transform_rot_y": 0.3,
+   "transform_rot_z": 0.0,
+   "transform_rot_w": 0,
+   "transform_scale": 1,
+   "scene_template_transform": "",
+   "vars": {
+    "url": "https://cdn.jsdelivr.net/gh/YOUR_GITHUB_USERNAME/shape-detective-ar@main/assets/models/solid_sphere_purple.glb"
+   },
+   "created_at": "2026-12-15T17:30:00.000000Z",
+   "updated_at": "2026-12-15T17:30:00.000000Z",
+   "transform_scale_x": 0.62,
+   "transform_scale_y": 0.62,
+   "transform_scale_z": 0.62,
+   "visible": true,
+   "object_list_version_id": 524,
+   "behaviours": [
+    {
+     "id": 9100045,
+     "behaviour_list_id": 7,
+     "page_object_id": -700004600,
+     "source_page_object_id": -700004600,
+     "vars": {
+      "Index": "0",
+      "Loop": "1",
+      "Stop_animation_on_last_frame": "1",
+      "Delay": "0"
+     },
+     "created_at": "2026-12-15T17:30:00.000000Z",
+     "updated_at": "2026-12-15T17:30:00.000000Z"
+    },
+    {
+     "id": 9100046,
+     "behaviour_list_id": 1,
+     "page_object_id": -700004600,
+     "source_page_object_id": -700004600,
+     "vars": {
+      "url": "https://YOUR_GITHUB_USERNAME.github.io/shape-detective-ar/training/index.html#case2",
+      "target": "_blank"
+     },
+     "created_at": "2026-12-15T17:30:00.000000Z",
+     "updated_at": "2026-12-15T17:30:00.000000Z"
+    }
+   ]
+  },
+  {
+   "id": -700004700,
+   "object_list_id": 1,
+   "caption_tooltip": "pair_circle_sphere.png",
+   "transform_pos_x": -3.264,
+   "transform_pos_y": 0.16,
+   "transform_pos_z": -1.862,
+   "transform_rot_x": 0.0,
+   "transform_rot_y": 0.3,
+   "transform_rot_z": 0.0,
+   "transform_rot_w": 0,
+   "transform_scale": 1,
+   "scene_template_transform": "",
+   "vars": {
+    "url": "https://cdn.jsdelivr.net/gh/YOUR_GITHUB_USERNAME/shape-detective-ar@main/assets/img/pair_circle_sphere.png",
+    "Alpha_Transparency": "1"
+   },
+   "created_at": "2026-12-15T17:30:00.000000Z",
+   "updated_at": "2026-12-15T17:30:00.000000Z",
+   "transform_scale_x": 0.74,
+   "transform_scale_y": 0.74,
+   "transform_scale_z": 0.74,
+   "visible": true,
+   "object_list_version_id": 521,
+   "behaviours": [
+    {
+     "id": 9100047,
+     "behaviour_list_id": 1,
+     "page_object_id": -700004700,
+     "source_page_object_id": -700004700,
+     "vars": {
+      "url": "https://YOUR_GITHUB_USERNAME.github.io/shape-detective-ar/training/index.html#case2",
+      "target": "_blank"
+     },
+     "created_at": "2026-12-15T17:30:00.000000Z",
+     "updated_at": "2026-12-15T17:30:00.000000Z"
+    }
+   ]
+  },
+  {
+   "id": -700004800,
+   "object_list_id": 2,
+   "caption_tooltip": "st2_flat_square.glb",
+   "transform_pos_x": -2.918,
+   "transform_pos_y": 0.01,
+   "transform_pos_z": -3.382,
+   "transform_rot_x": 0.0,
+   "transform_rot_y": 0.3,
+   "transform_rot_z": 0.0,
+   "transform_rot_w": 0,
+   "transform_scale": 1,
+   "scene_template_transform": "",
+   "vars": {
+    "url": "https://cdn.jsdelivr.net/gh/YOUR_GITHUB_USERNAME/shape-detective-ar@main/assets/models/st2_flat_square.glb"
+   },
+   "created_at": "2026-12-15T17:30:00.000000Z",
+   "updated_at": "2026-12-15T17:30:00.000000Z",
+   "transform_scale_x": 0.85,
+   "transform_scale_y": 0.85,
+   "transform_scale_z": 0.85,
+   "visible": true,
+   "object_list_version_id": 524,
+   "behaviours": [
+    {
+     "id": 9100048,
+     "behaviour_list_id": 7,
+     "page_object_id": -700004800,
+     "source_page_object_id": -700004800,
+     "vars": {
+      "Index": "0",
+      "Loop": "1",
+      "Stop_animation_on_last_frame": "1",
+      "Delay": "0"
+     },
+     "created_at": "2026-12-15T17:30:00.000000Z",
+     "updated_at": "2026-12-15T17:30:00.000000Z"
+    },
+    {
+     "id": 9100049,
+     "behaviour_list_id": 1,
+     "page_object_id": -700004800,
+     "source_page_object_id": -700004800,
+     "vars": {
+      "url": "https://YOUR_GITHUB_USERNAME.github.io/shape-detective-ar/training/index.html#case2",
+      "target": "_blank"
+     },
+     "created_at": "2026-12-15T17:30:00.000000Z",
+     "updated_at": "2026-12-15T17:30:00.000000Z"
+    }
+   ]
+  },
+  {
+   "id": -700004900,
+   "object_list_id": 2,
+   "caption_tooltip": "solid_cube_purple.glb",
+   "transform_pos_x": -2.697,
+   "transform_pos_y": 0.01,
+   "transform_pos_z": -2.666,
+   "transform_rot_x": 0.0,
+   "transform_rot_y": 0.3,
+   "transform_rot_z": 0.0,
+   "transform_rot_w": 0,
+   "transform_scale": 1,
+   "scene_template_transform": "",
+   "vars": {
+    "url": "https://cdn.jsdelivr.net/gh/YOUR_GITHUB_USERNAME/shape-detective-ar@main/assets/models/solid_cube_purple.glb"
+   },
+   "created_at": "2026-12-15T17:30:00.000000Z",
+   "updated_at": "2026-12-15T17:30:00.000000Z",
+   "transform_scale_x": 0.62,
+   "transform_scale_y": 0.62,
+   "transform_scale_z": 0.62,
+   "visible": true,
+   "object_list_version_id": 524,
+   "behaviours": [
+    {
+     "id": 9100050,
+     "behaviour_list_id": 7,
+     "page_object_id": -700004900,
+     "source_page_object_id": -700004900,
+     "vars": {
+      "Index": "0",
+      "Loop": "1",
+      "Stop_animation_on_last_frame": "1",
+      "Delay": "0"
+     },
+     "created_at": "2026-12-15T17:30:00.000000Z",
+     "updated_at": "2026-12-15T17:30:00.000000Z"
+    },
+    {
+     "id": 9100051,
+     "behaviour_list_id": 1,
+     "page_object_id": -700004900,
+     "source_page_object_id": -700004900,
+     "vars": {
+      "url": "https://YOUR_GITHUB_USERNAME.github.io/shape-detective-ar/training/index.html#case2",
+      "target": "_blank"
+     },
+     "created_at": "2026-12-15T17:30:00.000000Z",
+     "updated_at": "2026-12-15T17:30:00.000000Z"
+    }
+   ]
+  },
+  {
+   "id": -700005000,
+   "object_list_id": 1,
+   "caption_tooltip": "pair_square_cube.png",
+   "transform_pos_x": -2.519,
+   "transform_pos_y": 0.16,
+   "transform_pos_z": -2.092,
+   "transform_rot_x": 0.0,
+   "transform_rot_y": 0.3,
+   "transform_rot_z": 0.0,
+   "transform_rot_w": 0,
+   "transform_scale": 1,
+   "scene_template_transform": "",
+   "vars": {
+    "url": "https://cdn.jsdelivr.net/gh/YOUR_GITHUB_USERNAME/shape-detective-ar@main/assets/img/pair_square_cube.png",
+    "Alpha_Transparency": "1"
+   },
+   "created_at": "2026-12-15T17:30:00.000000Z",
+   "updated_at": "2026-12-15T17:30:00.000000Z",
+   "transform_scale_x": 0.74,
+   "transform_scale_y": 0.74,
+   "transform_scale_z": 0.74,
+   "visible": true,
+   "object_list_version_id": 521,
+   "behaviours": [
+    {
+     "id": 9100052,
+     "behaviour_list_id": 1,
+     "page_object_id": -700005000,
+     "source_page_object_id": -700005000,
+     "vars": {
+      "url": "https://YOUR_GITHUB_USERNAME.github.io/shape-detective-ar/training/index.html#case2",
+      "target": "_blank"
+     },
+     "created_at": "2026-12-15T17:30:00.000000Z",
+     "updated_at": "2026-12-15T17:30:00.000000Z"
+    }
+   ]
+  },
+  {
+   "id": -700005100,
+   "object_list_id": 2,
+   "caption_tooltip": "st2_flat_triangle.glb",
+   "transform_pos_x": -2.173,
+   "transform_pos_y": 0.01,
+   "transform_pos_z": -3.613,
+   "transform_rot_x": 0.0,
+   "transform_rot_y": 0.3,
+   "transform_rot_z": 0.0,
+   "transform_rot_w": 0,
+   "transform_scale": 1,
+   "scene_template_transform": "",
+   "vars": {
+    "url": "https://cdn.jsdelivr.net/gh/YOUR_GITHUB_USERNAME/shape-detective-ar@main/assets/models/st2_flat_triangle.glb"
+   },
+   "created_at": "2026-12-15T17:30:00.000000Z",
+   "updated_at": "2026-12-15T17:30:00.000000Z",
+   "transform_scale_x": 0.85,
+   "transform_scale_y": 0.85,
+   "transform_scale_z": 0.85,
+   "visible": true,
+   "object_list_version_id": 524,
+   "behaviours": [
+    {
+     "id": 9100053,
+     "behaviour_list_id": 7,
+     "page_object_id": -700005100,
+     "source_page_object_id": -700005100,
+     "vars": {
+      "Index": "0",
+      "Loop": "1",
+      "Stop_animation_on_last_frame": "1",
+      "Delay": "0"
+     },
+     "created_at": "2026-12-15T17:30:00.000000Z",
+     "updated_at": "2026-12-15T17:30:00.000000Z"
+    },
+    {
+     "id": 9100054,
+     "behaviour_list_id": 1,
+     "page_object_id": -700005100,
+     "source_page_object_id": -700005100,
+     "vars": {
+      "url": "https://YOUR_GITHUB_USERNAME.github.io/shape-detective-ar/training/index.html#case2",
+      "target": "_blank"
+     },
+     "created_at": "2026-12-15T17:30:00.000000Z",
+     "updated_at": "2026-12-15T17:30:00.000000Z"
+    }
+   ]
+  },
+  {
+   "id": -700005200,
+   "object_list_id": 2,
+   "caption_tooltip": "solid_pyramid_purple.glb",
+   "transform_pos_x": -1.951,
+   "transform_pos_y": 0.01,
+   "transform_pos_z": -2.896,
+   "transform_rot_x": 0.0,
+   "transform_rot_y": 0.3,
+   "transform_rot_z": 0.0,
+   "transform_rot_w": 0,
+   "transform_scale": 1,
+   "scene_template_transform": "",
+   "vars": {
+    "url": "https://cdn.jsdelivr.net/gh/YOUR_GITHUB_USERNAME/shape-detective-ar@main/assets/models/solid_pyramid_purple.glb"
+   },
+   "created_at": "2026-12-15T17:30:00.000000Z",
+   "updated_at": "2026-12-15T17:30:00.000000Z",
+   "transform_scale_x": 0.62,
+   "transform_scale_y": 0.62,
+   "transform_scale_z": 0.62,
+   "visible": true,
+   "object_list_version_id": 524,
+   "behaviours": [
+    {
+     "id": 9100055,
+     "behaviour_list_id": 7,
+     "page_object_id": -700005200,
+     "source_page_object_id": -700005200,
+     "vars": {
+      "Index": "0",
+      "Loop": "1",
+      "Stop_animation_on_last_frame": "1",
+      "Delay": "0"
+     },
+     "created_at": "2026-12-15T17:30:00.000000Z",
+     "updated_at": "2026-12-15T17:30:00.000000Z"
+    },
+    {
+     "id": 9100056,
+     "behaviour_list_id": 1,
+     "page_object_id": -700005200,
+     "source_page_object_id": -700005200,
+     "vars": {
+      "url": "https://YOUR_GITHUB_USERNAME.github.io/shape-detective-ar/training/index.html#case2",
+      "target": "_blank"
+     },
+     "created_at": "2026-12-15T17:30:00.000000Z",
+     "updated_at": "2026-12-15T17:30:00.000000Z"
+    }
+   ]
+  },
+  {
+   "id": -700005300,
+   "object_list_id": 1,
+   "caption_tooltip": "pair_triangle_pyramid.png",
+   "transform_pos_x": -1.774,
+   "transform_pos_y": 0.16,
+   "transform_pos_z": -2.323,
+   "transform_rot_x": 0.0,
+   "transform_rot_y": 0.3,
+   "transform_rot_z": 0.0,
+   "transform_rot_w": 0,
+   "transform_scale": 1,
+   "scene_template_transform": "",
+   "vars": {
+    "url": "https://cdn.jsdelivr.net/gh/YOUR_GITHUB_USERNAME/shape-detective-ar@main/assets/img/pair_triangle_pyramid.png",
+    "Alpha_Transparency": "1"
+   },
+   "created_at": "2026-12-15T17:30:00.000000Z",
+   "updated_at": "2026-12-15T17:30:00.000000Z",
+   "transform_scale_x": 0.74,
+   "transform_scale_y": 0.74,
+   "transform_scale_z": 0.74,
+   "visible": true,
+   "object_list_version_id": 521,
+   "behaviours": [
+    {
+     "id": 9100057,
+     "behaviour_list_id": 1,
+     "page_object_id": -700005300,
+     "source_page_object_id": -700005300,
+     "vars": {
+      "url": "https://YOUR_GITHUB_USERNAME.github.io/shape-detective-ar/training/index.html#case2",
+      "target": "_blank"
+     },
+     "created_at": "2026-12-15T17:30:00.000000Z",
+     "updated_at": "2026-12-15T17:30:00.000000Z"
+    }
+   ]
+  },
+  {
+   "id": -700005400,
+   "object_list_id": 1,
+   "caption_tooltip": "tag_flat_shape.png",
+   "transform_pos_x": -1.533,
+   "transform_pos_y": 0.95,
+   "transform_pos_z": -3.811,
+   "transform_rot_x": 0.0,
+   "transform_rot_y": 0.3,
+   "transform_rot_z": 0.0,
+   "transform_rot_w": 0,
+   "transform_scale": 1,
+   "scene_template_transform": "",
+   "vars": {
+    "url": "https://cdn.jsdelivr.net/gh/YOUR_GITHUB_USERNAME/shape-detective-ar@main/assets/img/tag_flat_shape.png",
+    "Alpha_Transparency": "1"
+   },
+   "created_at": "2026-12-15T17:30:00.000000Z",
+   "updated_at": "2026-12-15T17:30:00.000000Z",
+   "transform_scale_x": 0.6,
+   "transform_scale_y": 0.6,
+   "transform_scale_z": 0.6,
+   "visible": true,
+   "object_list_version_id": 521,
+   "behaviours": [
+    {
+     "id": 9100058,
+     "behaviour_list_id": 1,
+     "page_object_id": -700005400,
+     "source_page_object_id": -700005400,
+     "vars": {
+      "url": "https://YOUR_GITHUB_USERNAME.github.io/shape-detective-ar/training/index.html#case2",
+      "target": "_blank"
+     },
+     "created_at": "2026-12-15T17:30:00.000000Z",
+     "updated_at": "2026-12-15T17:30:00.000000Z"
+    }
+   ]
+  },
+  {
+   "id": -700005500,
+   "object_list_id": 1,
+   "caption_tooltip": "tag_solid.png",
+   "transform_pos_x": -1.311,
+   "transform_pos_y": 0.55,
+   "transform_pos_z": -3.094,
+   "transform_rot_x": 0.0,
+   "transform_rot_y": 0.3,
+   "transform_rot_z": 0.0,
+   "transform_rot_w": 0,
+   "transform_scale": 1,
+   "scene_template_transform": "",
+   "vars": {
+    "url": "https://cdn.jsdelivr.net/gh/YOUR_GITHUB_USERNAME/shape-detective-ar@main/assets/img/tag_solid.png",
+    "Alpha_Transparency": "1"
+   },
+   "created_at": "2026-12-15T17:30:00.000000Z",
+   "updated_at": "2026-12-15T17:30:00.000000Z",
+   "transform_scale_x": 0.5,
+   "transform_scale_y": 0.5,
+   "transform_scale_z": 0.5,
+   "visible": true,
+   "object_list_version_id": 521,
+   "behaviours": [
+    {
+     "id": 9100059,
+     "behaviour_list_id": 1,
+     "page_object_id": -700005500,
+     "source_page_object_id": -700005500,
+     "vars": {
+      "url": "https://YOUR_GITHUB_USERNAME.github.io/shape-detective-ar/training/index.html#case2",
+      "target": "_blank"
+     },
+     "created_at": "2026-12-15T17:30:00.000000Z",
+     "updated_at": "2026-12-15T17:30:00.000000Z"
+    }
+   ]
+  },
+  {
+   "id": -700005600,
+   "object_list_id": 2,
+   "caption_tooltip": "st3_soccer_ball.glb",
+   "transform_pos_x": -1.0,
+   "transform_pos_y": 0.01,
+   "transform_pos_z": -3.55,
+   "transform_rot_x": 0.0,
+   "transform_rot_y": 0.0,
+   "transform_rot_z": 0.0,
+   "transform_rot_w": 0,
+   "transform_scale": 1,
+   "scene_template_transform": "",
+   "vars": {
+    "url": "https://cdn.jsdelivr.net/gh/YOUR_GITHUB_USERNAME/shape-detective-ar@main/assets/models/st3_soccer_ball.glb"
+   },
+   "created_at": "2026-12-15T17:30:00.000000Z",
+   "updated_at": "2026-12-15T17:30:00.000000Z",
+   "transform_scale_x": 0.75,
+   "transform_scale_y": 0.75,
+   "transform_scale_z": 0.75,
+   "visible": true,
+   "object_list_version_id": 524,
+   "behaviours": [
+    {
+     "id": 9100060,
+     "behaviour_list_id": 7,
+     "page_object_id": -700005600,
+     "source_page_object_id": -700005600,
+     "vars": {
+      "Index": "0",
+      "Loop": "1",
+      "Stop_animation_on_last_frame": "1",
+      "Delay": "0"
+     },
+     "created_at": "2026-12-15T17:30:00.000000Z",
+     "updated_at": "2026-12-15T17:30:00.000000Z"
+    },
+    {
+     "id": 9100061,
+     "behaviour_list_id": 1,
+     "page_object_id": -700005600,
+     "source_page_object_id": -700005600,
+     "vars": {
+      "url": "https://YOUR_GITHUB_USERNAME.github.io/shape-detective-ar/training/index.html#case3",
+      "target": "_blank"
+     },
+     "created_at": "2026-12-15T17:30:00.000000Z",
+     "updated_at": "2026-12-15T17:30:00.000000Z"
+    }
+   ]
+  },
+  {
+   "id": -700005700,
+   "object_list_id": 2,
+   "caption_tooltip": "solid_sphere_gold.glb",
+   "transform_pos_x": -1.0,
+   "transform_pos_y": 0.01,
+   "transform_pos_z": -2.75,
+   "transform_rot_x": 0.0,
+   "transform_rot_y": 0.0,
+   "transform_rot_z": 0.0,
+   "transform_rot_w": 0,
+   "transform_scale": 1,
+   "scene_template_transform": "",
+   "vars": {
+    "url": "https://cdn.jsdelivr.net/gh/YOUR_GITHUB_USERNAME/shape-detective-ar@main/assets/models/solid_sphere_gold.glb"
+   },
+   "created_at": "2026-12-15T17:30:00.000000Z",
+   "updated_at": "2026-12-15T17:30:00.000000Z",
+   "transform_scale_x": 0.55,
+   "transform_scale_y": 0.55,
+   "transform_scale_z": 0.55,
+   "visible": true,
+   "object_list_version_id": 524,
+   "behaviours": [
+    {
+     "id": 9100062,
+     "behaviour_list_id": 7,
+     "page_object_id": -700005700,
+     "source_page_object_id": -700005700,
+     "vars": {
+      "Index": "0",
+      "Loop": "1",
+      "Stop_animation_on_last_frame": "1",
+      "Delay": "0"
+     },
+     "created_at": "2026-12-15T17:30:00.000000Z",
+     "updated_at": "2026-12-15T17:30:00.000000Z"
+    },
+    {
+     "id": 9100063,
+     "behaviour_list_id": 1,
+     "page_object_id": -700005700,
+     "source_page_object_id": -700005700,
+     "vars": {
+      "url": "https://YOUR_GITHUB_USERNAME.github.io/shape-detective-ar/training/index.html#case3",
+      "target": "_blank"
+     },
+     "created_at": "2026-12-15T17:30:00.000000Z",
+     "updated_at": "2026-12-15T17:30:00.000000Z"
+    }
+   ]
+  },
+  {
+   "id": -700005800,
+   "object_list_id": 2,
+   "caption_tooltip": "st3_juice_box.glb",
+   "transform_pos_x": -0.5,
+   "transform_pos_y": 0.01,
+   "transform_pos_z": -3.55,
+   "transform_rot_x": 0.0,
+   "transform_rot_y": 0.0,
+   "transform_rot_z": 0.0,
+   "transform_rot_w": 0,
+   "transform_scale": 1,
+   "scene_template_transform": "",
+   "vars": {
+    "url": "https://cdn.jsdelivr.net/gh/YOUR_GITHUB_USERNAME/shape-detective-ar@main/assets/models/st3_juice_box.glb"
+   },
+   "created_at": "2026-12-15T17:30:00.000000Z",
+   "updated_at": "2026-12-15T17:30:00.000000Z",
+   "transform_scale_x": 0.75,
+   "transform_scale_y": 0.75,
+   "transform_scale_z": 0.75,
+   "visible": true,
+   "object_list_version_id": 524,
+   "behaviours": [
+    {
+     "id": 9100064,
+     "behaviour_list_id": 7,
+     "page_object_id": -700005800,
+     "source_page_object_id": -700005800,
+     "vars": {
+      "Index": "0",
+      "Loop": "1",
+      "Stop_animation_on_last_frame": "1",
+      "Delay": "0"
+     },
+     "created_at": "2026-12-15T17:30:00.000000Z",
+     "updated_at": "2026-12-15T17:30:00.000000Z"
+    },
+    {
+     "id": 9100065,
+     "behaviour_list_id": 1,
+     "page_object_id": -700005800,
+     "source_page_object_id": -700005800,
+     "vars": {
+      "url": "https://YOUR_GITHUB_USERNAME.github.io/shape-detective-ar/training/index.html#case3",
+      "target": "_blank"
+     },
+     "created_at": "2026-12-15T17:30:00.000000Z",
+     "updated_at": "2026-12-15T17:30:00.000000Z"
+    }
+   ]
+  },
+  {
+   "id": -700005900,
+   "object_list_id": 2,
+   "caption_tooltip": "solid_cuboid_gold.glb",
+   "transform_pos_x": -0.5,
+   "transform_pos_y": 0.01,
+   "transform_pos_z": -2.75,
+   "transform_rot_x": 0.0,
+   "transform_rot_y": 0.0,
+   "transform_rot_z": 0.0,
+   "transform_rot_w": 0,
+   "transform_scale": 1,
+   "scene_template_transform": "",
+   "vars": {
+    "url": "https://cdn.jsdelivr.net/gh/YOUR_GITHUB_USERNAME/shape-detective-ar@main/assets/models/solid_cuboid_gold.glb"
+   },
+   "created_at": "2026-12-15T17:30:00.000000Z",
+   "updated_at": "2026-12-15T17:30:00.000000Z",
+   "transform_scale_x": 0.55,
+   "transform_scale_y": 0.55,
+   "transform_scale_z": 0.55,
+   "visible": true,
+   "object_list_version_id": 524,
+   "behaviours": [
+    {
+     "id": 9100066,
+     "behaviour_list_id": 7,
+     "page_object_id": -700005900,
+     "source_page_object_id": -700005900,
+     "vars": {
+      "Index": "0",
+      "Loop": "1",
+      "Stop_animation_on_last_frame": "1",
+      "Delay": "0"
+     },
+     "created_at": "2026-12-15T17:30:00.000000Z",
+     "updated_at": "2026-12-15T17:30:00.000000Z"
+    },
+    {
+     "id": 9100067,
+     "behaviour_list_id": 1,
+     "page_object_id": -700005900,
+     "source_page_object_id": -700005900,
+     "vars": {
+      "url": "https://YOUR_GITHUB_USERNAME.github.io/shape-detective-ar/training/index.html#case3",
+      "target": "_blank"
+     },
+     "created_at": "2026-12-15T17:30:00.000000Z",
+     "updated_at": "2026-12-15T17:30:00.000000Z"
+    }
+   ]
+  },
+  {
+   "id": -700006000,
+   "object_list_id": 2,
+   "caption_tooltip": "st3_drink_can.glb",
+   "transform_pos_x": 0.0,
+   "transform_pos_y": 0.01,
+   "transform_pos_z": -3.55,
+   "transform_rot_x": 0.0,
+   "transform_rot_y": 0.0,
+   "transform_rot_z": 0.0,
+   "transform_rot_w": 0,
+   "transform_scale": 1,
+   "scene_template_transform": "",
+   "vars": {
+    "url": "https://cdn.jsdelivr.net/gh/YOUR_GITHUB_USERNAME/shape-detective-ar@main/assets/models/st3_drink_can.glb"
+   },
+   "created_at": "2026-12-15T17:30:00.000000Z",
+   "updated_at": "2026-12-15T17:30:00.000000Z",
+   "transform_scale_x": 0.75,
+   "transform_scale_y": 0.75,
+   "transform_scale_z": 0.75,
+   "visible": true,
+   "object_list_version_id": 524,
+   "behaviours": [
+    {
+     "id": 9100068,
+     "behaviour_list_id": 7,
+     "page_object_id": -700006000,
+     "source_page_object_id": -700006000,
+     "vars": {
+      "Index": "0",
+      "Loop": "1",
+      "Stop_animation_on_last_frame": "1",
+      "Delay": "0"
+     },
+     "created_at": "2026-12-15T17:30:00.000000Z",
+     "updated_at": "2026-12-15T17:30:00.000000Z"
+    },
+    {
+     "id": 9100069,
+     "behaviour_list_id": 1,
+     "page_object_id": -700006000,
+     "source_page_object_id": -700006000,
+     "vars": {
+      "url": "https://YOUR_GITHUB_USERNAME.github.io/shape-detective-ar/training/index.html#case3",
+      "target": "_blank"
+     },
+     "created_at": "2026-12-15T17:30:00.000000Z",
+     "updated_at": "2026-12-15T17:30:00.000000Z"
+    }
+   ]
+  },
+  {
+   "id": -700006100,
+   "object_list_id": 2,
+   "caption_tooltip": "solid_cylinder_gold.glb",
+   "transform_pos_x": 0.0,
+   "transform_pos_y": 0.01,
+   "transform_pos_z": -2.75,
+   "transform_rot_x": 0.0,
+   "transform_rot_y": 0.0,
+   "transform_rot_z": 0.0,
+   "transform_rot_w": 0,
+   "transform_scale": 1,
+   "scene_template_transform": "",
+   "vars": {
+    "url": "https://cdn.jsdelivr.net/gh/YOUR_GITHUB_USERNAME/shape-detective-ar@main/assets/models/solid_cylinder_gold.glb"
+   },
+   "created_at": "2026-12-15T17:30:00.000000Z",
+   "updated_at": "2026-12-15T17:30:00.000000Z",
+   "transform_scale_x": 0.55,
+   "transform_scale_y": 0.55,
+   "transform_scale_z": 0.55,
+   "visible": true,
+   "object_list_version_id": 524,
+   "behaviours": [
+    {
+     "id": 9100070,
+     "behaviour_list_id": 7,
+     "page_object_id": -700006100,
+     "source_page_object_id": -700006100,
+     "vars": {
+      "Index": "0",
+      "Loop": "1",
+      "Stop_animation_on_last_frame": "1",
+      "Delay": "0"
+     },
+     "created_at": "2026-12-15T17:30:00.000000Z",
+     "updated_at": "2026-12-15T17:30:00.000000Z"
+    },
+    {
+     "id": 9100071,
+     "behaviour_list_id": 1,
+     "page_object_id": -700006100,
+     "source_page_object_id": -700006100,
+     "vars": {
+      "url": "https://YOUR_GITHUB_USERNAME.github.io/shape-detective-ar/training/index.html#case3",
+      "target": "_blank"
+     },
+     "created_at": "2026-12-15T17:30:00.000000Z",
+     "updated_at": "2026-12-15T17:30:00.000000Z"
+    }
+   ]
+  },
+  {
+   "id": -700006200,
+   "object_list_id": 2,
+   "caption_tooltip": "st3_gift_box.glb",
+   "transform_pos_x": 0.5,
+   "transform_pos_y": 0.01,
+   "transform_pos_z": -3.55,
+   "transform_rot_x": 0.0,
+   "transform_rot_y": 0.0,
+   "transform_rot_z": 0.0,
+   "transform_rot_w": 0,
+   "transform_scale": 1,
+   "scene_template_transform": "",
+   "vars": {
+    "url": "https://cdn.jsdelivr.net/gh/YOUR_GITHUB_USERNAME/shape-detective-ar@main/assets/models/st3_gift_box.glb"
+   },
+   "created_at": "2026-12-15T17:30:00.000000Z",
+   "updated_at": "2026-12-15T17:30:00.000000Z",
+   "transform_scale_x": 0.75,
+   "transform_scale_y": 0.75,
+   "transform_scale_z": 0.75,
+   "visible": true,
+   "object_list_version_id": 524,
+   "behaviours": [
+    {
+     "id": 9100072,
+     "behaviour_list_id": 7,
+     "page_object_id": -700006200,
+     "source_page_object_id": -700006200,
+     "vars": {
+      "Index": "0",
+      "Loop": "1",
+      "Stop_animation_on_last_frame": "1",
+      "Delay": "0"
+     },
+     "created_at": "2026-12-15T17:30:00.000000Z",
+     "updated_at": "2026-12-15T17:30:00.000000Z"
+    },
+    {
+     "id": 9100073,
+     "behaviour_list_id": 1,
+     "page_object_id": -700006200,
+     "source_page_object_id": -700006200,
+     "vars": {
+      "url": "https://YOUR_GITHUB_USERNAME.github.io/shape-detective-ar/training/index.html#case3",
+      "target": "_blank"
+     },
+     "created_at": "2026-12-15T17:30:00.000000Z",
+     "updated_at": "2026-12-15T17:30:00.000000Z"
+    }
+   ]
+  },
+  {
+   "id": -700006300,
+   "object_list_id": 2,
+   "caption_tooltip": "solid_cube_gold.glb",
+   "transform_pos_x": 0.5,
+   "transform_pos_y": 0.01,
+   "transform_pos_z": -2.75,
+   "transform_rot_x": 0.0,
+   "transform_rot_y": 0.0,
+   "transform_rot_z": 0.0,
+   "transform_rot_w": 0,
+   "transform_scale": 1,
+   "scene_template_transform": "",
+   "vars": {
+    "url": "https://cdn.jsdelivr.net/gh/YOUR_GITHUB_USERNAME/shape-detective-ar@main/assets/models/solid_cube_gold.glb"
+   },
+   "created_at": "2026-12-15T17:30:00.000000Z",
+   "updated_at": "2026-12-15T17:30:00.000000Z",
+   "transform_scale_x": 0.55,
+   "transform_scale_y": 0.55,
+   "transform_scale_z": 0.55,
+   "visible": true,
+   "object_list_version_id": 524,
+   "behaviours": [
+    {
+     "id": 9100074,
+     "behaviour_list_id": 7,
+     "page_object_id": -700006300,
+     "source_page_object_id": -700006300,
+     "vars": {
+      "Index": "0",
+      "Loop": "1",
+      "Stop_animation_on_last_frame": "1",
+      "Delay": "0"
+     },
+     "created_at": "2026-12-15T17:30:00.000000Z",
+     "updated_at": "2026-12-15T17:30:00.000000Z"
+    },
+    {
+     "id": 9100075,
+     "behaviour_list_id": 1,
+     "page_object_id": -700006300,
+     "source_page_object_id": -700006300,
+     "vars": {
+      "url": "https://YOUR_GITHUB_USERNAME.github.io/shape-detective-ar/training/index.html#case3",
+      "target": "_blank"
+     },
+     "created_at": "2026-12-15T17:30:00.000000Z",
+     "updated_at": "2026-12-15T17:30:00.000000Z"
+    }
+   ]
+  },
+  {
+   "id": -700006400,
+   "object_list_id": 2,
+   "caption_tooltip": "st3_party_hat.glb",
+   "transform_pos_x": 1.0,
+   "transform_pos_y": 0.01,
+   "transform_pos_z": -3.55,
+   "transform_rot_x": 0.0,
+   "transform_rot_y": 0.0,
+   "transform_rot_z": 0.0,
+   "transform_rot_w": 0,
+   "transform_scale": 1,
+   "scene_template_transform": "",
+   "vars": {
+    "url": "https://cdn.jsdelivr.net/gh/YOUR_GITHUB_USERNAME/shape-detective-ar@main/assets/models/st3_party_hat.glb"
+   },
+   "created_at": "2026-12-15T17:30:00.000000Z",
+   "updated_at": "2026-12-15T17:30:00.000000Z",
+   "transform_scale_x": 0.75,
+   "transform_scale_y": 0.75,
+   "transform_scale_z": 0.75,
+   "visible": true,
+   "object_list_version_id": 524,
+   "behaviours": [
+    {
+     "id": 9100076,
+     "behaviour_list_id": 7,
+     "page_object_id": -700006400,
+     "source_page_object_id": -700006400,
+     "vars": {
+      "Index": "0",
+      "Loop": "1",
+      "Stop_animation_on_last_frame": "1",
+      "Delay": "0"
+     },
+     "created_at": "2026-12-15T17:30:00.000000Z",
+     "updated_at": "2026-12-15T17:30:00.000000Z"
+    },
+    {
+     "id": 9100077,
+     "behaviour_list_id": 1,
+     "page_object_id": -700006400,
+     "source_page_object_id": -700006400,
+     "vars": {
+      "url": "https://YOUR_GITHUB_USERNAME.github.io/shape-detective-ar/training/index.html#case3",
+      "target": "_blank"
+     },
+     "created_at": "2026-12-15T17:30:00.000000Z",
+     "updated_at": "2026-12-15T17:30:00.000000Z"
+    }
+   ]
+  },
+  {
+   "id": -700006500,
+   "object_list_id": 2,
+   "caption_tooltip": "solid_cone_gold.glb",
+   "transform_pos_x": 1.0,
+   "transform_pos_y": 0.01,
+   "transform_pos_z": -2.75,
+   "transform_rot_x": 0.0,
+   "transform_rot_y": 0.0,
+   "transform_rot_z": 0.0,
+   "transform_rot_w": 0,
+   "transform_scale": 1,
+   "scene_template_transform": "",
+   "vars": {
+    "url": "https://cdn.jsdelivr.net/gh/YOUR_GITHUB_USERNAME/shape-detective-ar@main/assets/models/solid_cone_gold.glb"
+   },
+   "created_at": "2026-12-15T17:30:00.000000Z",
+   "updated_at": "2026-12-15T17:30:00.000000Z",
+   "transform_scale_x": 0.55,
+   "transform_scale_y": 0.55,
+   "transform_scale_z": 0.55,
+   "visible": true,
+   "object_list_version_id": 524,
+   "behaviours": [
+    {
+     "id": 9100078,
+     "behaviour_list_id": 7,
+     "page_object_id": -700006500,
+     "source_page_object_id": -700006500,
+     "vars": {
+      "Index": "0",
+      "Loop": "1",
+      "Stop_animation_on_last_frame": "1",
+      "Delay": "0"
+     },
+     "created_at": "2026-12-15T17:30:00.000000Z",
+     "updated_at": "2026-12-15T17:30:00.000000Z"
+    },
+    {
+     "id": 9100079,
+     "behaviour_list_id": 1,
+     "page_object_id": -700006500,
+     "source_page_object_id": -700006500,
+     "vars": {
+      "url": "https://YOUR_GITHUB_USERNAME.github.io/shape-detective-ar/training/index.html#case3",
+      "target": "_blank"
+     },
+     "created_at": "2026-12-15T17:30:00.000000Z",
+     "updated_at": "2026-12-15T17:30:00.000000Z"
+    }
+   ]
+  },
+  {
+   "id": -700006600,
+   "object_list_id": 2,
+   "caption_tooltip": "st4_cube_slides.glb",
+   "transform_pos_x": 2.23,
+   "transform_pos_y": 0.01,
+   "transform_pos_z": -3.595,
+   "transform_rot_x": 0.0,
+   "transform_rot_y": -0.3,
+   "transform_rot_z": 0.0,
+   "transform_rot_w": 0,
+   "transform_scale": 1,
+   "scene_template_transform": "",
+   "vars": {
+    "url": "https://cdn.jsdelivr.net/gh/YOUR_GITHUB_USERNAME/shape-detective-ar@main/assets/models/st4_cube_slides.glb"
+   },
+   "created_at": "2026-12-15T17:30:00.000000Z",
+   "updated_at": "2026-12-15T17:30:00.000000Z",
+   "transform_scale_x": 0.9,
+   "transform_scale_y": 0.9,
+   "transform_scale_z": 0.9,
+   "visible": true,
+   "object_list_version_id": 524,
+   "behaviours": [
+    {
+     "id": 9100080,
+     "behaviour_list_id": 7,
+     "page_object_id": -700006600,
+     "source_page_object_id": -700006600,
+     "vars": {
+      "Index": "0",
+      "Loop": "1",
+      "Stop_animation_on_last_frame": "1",
+      "Delay": "0"
+     },
+     "created_at": "2026-12-15T17:30:00.000000Z",
+     "updated_at": "2026-12-15T17:30:00.000000Z"
+    },
+    {
+     "id": 9100081,
+     "behaviour_list_id": 1,
+     "page_object_id": -700006600,
+     "source_page_object_id": -700006600,
+     "vars": {
+      "url": "https://YOUR_GITHUB_USERNAME.github.io/shape-detective-ar/training/index.html#case4",
+      "target": "_blank"
+     },
+     "created_at": "2026-12-15T17:30:00.000000Z",
+     "updated_at": "2026-12-15T17:30:00.000000Z"
+    }
+   ]
+  },
+  {
+   "id": -700006700,
+   "object_list_id": 2,
+   "caption_tooltip": "st4_sphere_rolls.glb",
+   "transform_pos_x": 3.606,
+   "transform_pos_y": 0.01,
+   "transform_pos_z": -3.169,
+   "transform_rot_x": 0.0,
+   "transform_rot_y": -0.3,
+   "transform_rot_z": 0.0,
+   "transform_rot_w": 0,
+   "transform_scale": 1,
+   "scene_template_transform": "",
+   "vars": {
+    "url": "https://cdn.jsdelivr.net/gh/YOUR_GITHUB_USERNAME/shape-detective-ar@main/assets/models/st4_sphere_rolls.glb"
+   },
+   "created_at": "2026-12-15T17:30:00.000000Z",
+   "updated_at": "2026-12-15T17:30:00.000000Z",
+   "transform_scale_x": 0.9,
+   "transform_scale_y": 0.9,
+   "transform_scale_z": 0.9,
+   "visible": true,
+   "object_list_version_id": 524,
+   "behaviours": [
+    {
+     "id": 9100082,
+     "behaviour_list_id": 7,
+     "page_object_id": -700006700,
+     "source_page_object_id": -700006700,
+     "vars": {
+      "Index": "0",
+      "Loop": "1",
+      "Stop_animation_on_last_frame": "1",
+      "Delay": "0"
+     },
+     "created_at": "2026-12-15T17:30:00.000000Z",
+     "updated_at": "2026-12-15T17:30:00.000000Z"
+    },
+    {
+     "id": 9100083,
+     "behaviour_list_id": 1,
+     "page_object_id": -700006700,
+     "source_page_object_id": -700006700,
+     "vars": {
+      "url": "https://YOUR_GITHUB_USERNAME.github.io/shape-detective-ar/training/index.html#case4",
+      "target": "_blank"
+     },
+     "created_at": "2026-12-15T17:30:00.000000Z",
+     "updated_at": "2026-12-15T17:30:00.000000Z"
+    }
+   ]
+  },
+  {
+   "id": -700006800,
+   "object_list_id": 2,
+   "caption_tooltip": "st4_cylinder_rolls.glb",
+   "transform_pos_x": 1.979,
+   "transform_pos_y": 0.01,
+   "transform_pos_z": -2.783,
+   "transform_rot_x": 0.0,
+   "transform_rot_y": -0.3,
+   "transform_rot_z": 0.0,
+   "transform_rot_w": 0,
+   "transform_scale": 1,
+   "scene_template_transform": "",
+   "vars": {
+    "url": "https://cdn.jsdelivr.net/gh/YOUR_GITHUB_USERNAME/shape-detective-ar@main/assets/models/st4_cylinder_rolls.glb"
+   },
+   "created_at": "2026-12-15T17:30:00.000000Z",
+   "updated_at": "2026-12-15T17:30:00.000000Z",
+   "transform_scale_x": 0.9,
+   "transform_scale_y": 0.9,
+   "transform_scale_z": 0.9,
+   "visible": true,
+   "object_list_version_id": 524,
+   "behaviours": [
+    {
+     "id": 9100084,
+     "behaviour_list_id": 7,
+     "page_object_id": -700006800,
+     "source_page_object_id": -700006800,
+     "vars": {
+      "Index": "0",
+      "Loop": "1",
+      "Stop_animation_on_last_frame": "1",
+      "Delay": "0"
+     },
+     "created_at": "2026-12-15T17:30:00.000000Z",
+     "updated_at": "2026-12-15T17:30:00.000000Z"
+    },
+    {
+     "id": 9100085,
+     "behaviour_list_id": 1,
+     "page_object_id": -700006800,
+     "source_page_object_id": -700006800,
+     "vars": {
+      "url": "https://YOUR_GITHUB_USERNAME.github.io/shape-detective-ar/training/index.html#case4",
+      "target": "_blank"
+     },
+     "created_at": "2026-12-15T17:30:00.000000Z",
+     "updated_at": "2026-12-15T17:30:00.000000Z"
+    }
+   ]
+  },
+  {
+   "id": -700006900,
+   "object_list_id": 2,
+   "caption_tooltip": "st4_cone_rolls.glb",
+   "transform_pos_x": 3.24,
+   "transform_pos_y": 0.01,
+   "transform_pos_z": -2.393,
+   "transform_rot_x": 0.0,
+   "transform_rot_y": -0.3,
+   "transform_rot_z": 0.0,
+   "transform_rot_w": 0,
+   "transform_scale": 1,
+   "scene_template_transform": "",
+   "vars": {
+    "url": "https://cdn.jsdelivr.net/gh/YOUR_GITHUB_USERNAME/shape-detective-ar@main/assets/models/st4_cone_rolls.glb"
+   },
+   "created_at": "2026-12-15T17:30:00.000000Z",
+   "updated_at": "2026-12-15T17:30:00.000000Z",
+   "transform_scale_x": 0.9,
+   "transform_scale_y": 0.9,
+   "transform_scale_z": 0.9,
+   "visible": true,
+   "object_list_version_id": 524,
+   "behaviours": [
+    {
+     "id": 9100086,
+     "behaviour_list_id": 7,
+     "page_object_id": -700006900,
+     "source_page_object_id": -700006900,
+     "vars": {
+      "Index": "0",
+      "Loop": "1",
+      "Stop_animation_on_last_frame": "1",
+      "Delay": "0"
+     },
+     "created_at": "2026-12-15T17:30:00.000000Z",
+     "updated_at": "2026-12-15T17:30:00.000000Z"
+    },
+    {
+     "id": 9100087,
+     "behaviour_list_id": 1,
+     "page_object_id": -700006900,
+     "source_page_object_id": -700006900,
+     "vars": {
+      "url": "https://YOUR_GITHUB_USERNAME.github.io/shape-detective-ar/training/index.html#case4",
+      "target": "_blank"
+     },
+     "created_at": "2026-12-15T17:30:00.000000Z",
+     "updated_at": "2026-12-15T17:30:00.000000Z"
+    }
+   ]
+  },
+  {
+   "id": -700007000,
+   "object_list_id": 1,
+   "caption_tooltip": "legend_flat.png",
+   "transform_pos_x": 1.949,
+   "transform_pos_y": 0.17,
+   "transform_pos_z": -2.112,
+   "transform_rot_x": 0.0,
+   "transform_rot_y": -0.3,
+   "transform_rot_z": 0.0,
+   "transform_rot_w": 0,
+   "transform_scale": 1,
+   "scene_template_transform": "",
+   "vars": {
+    "url": "https://cdn.jsdelivr.net/gh/YOUR_GITHUB_USERNAME/shape-detective-ar@main/assets/img/legend_flat.png",
+    "Alpha_Transparency": "1"
+   },
+   "created_at": "2026-12-15T17:30:00.000000Z",
+   "updated_at": "2026-12-15T17:30:00.000000Z",
+   "transform_scale_x": 1.0,
+   "transform_scale_y": 1.0,
+   "transform_scale_z": 1.0,
+   "visible": true,
+   "object_list_version_id": 521,
+   "behaviours": [
+    {
+     "id": 9100088,
+     "behaviour_list_id": 1,
+     "page_object_id": -700007000,
+     "source_page_object_id": -700007000,
+     "vars": {
+      "url": "https://YOUR_GITHUB_USERNAME.github.io/shape-detective-ar/training/index.html#case4",
+      "target": "_blank"
+     },
+     "created_at": "2026-12-15T17:30:00.000000Z",
+     "updated_at": "2026-12-15T17:30:00.000000Z"
+    }
+   ]
+  },
+  {
+   "id": -700007100,
+   "object_list_id": 1,
+   "caption_tooltip": "legend_curved.png",
+   "transform_pos_x": 3.0,
+   "transform_pos_y": 0.17,
+   "transform_pos_z": -1.787,
+   "transform_rot_x": 0.0,
+   "transform_rot_y": -0.3,
+   "transform_rot_z": 0.0,
+   "transform_rot_w": 0,
+   "transform_scale": 1,
+   "scene_template_transform": "",
+   "vars": {
+    "url": "https://cdn.jsdelivr.net/gh/YOUR_GITHUB_USERNAME/shape-detective-ar@main/assets/img/legend_curved.png",
+    "Alpha_Transparency": "1"
+   },
+   "created_at": "2026-12-15T17:30:00.000000Z",
+   "updated_at": "2026-12-15T17:30:00.000000Z",
+   "transform_scale_x": 1.0,
+   "transform_scale_y": 1.0,
+   "transform_scale_z": 1.0,
+   "visible": true,
+   "object_list_version_id": 521,
+   "behaviours": [
+    {
+     "id": 9100089,
+     "behaviour_list_id": 1,
+     "page_object_id": -700007100,
+     "source_page_object_id": -700007100,
+     "vars": {
+      "url": "https://YOUR_GITHUB_USERNAME.github.io/shape-detective-ar/training/index.html#case4",
+      "target": "_blank"
+     },
+     "created_at": "2026-12-15T17:30:00.000000Z",
+     "updated_at": "2026-12-15T17:30:00.000000Z"
+    }
+   ]
+  },
+  {
+   "id": -700007200,
+   "object_list_id": 2,
+   "caption_tooltip": "st5_counter_cube.glb",
+   "transform_pos_x": 3.031,
+   "transform_pos_y": 0.01,
+   "transform_pos_z": -0.097,
+   "transform_rot_x": 0.0,
+   "transform_rot_y": -0.93,
+   "transform_rot_z": 0.0,
+   "transform_rot_w": 0,
+   "transform_scale": 1,
+   "scene_template_transform": "",
+   "vars": {
+    "url": "https://cdn.jsdelivr.net/gh/YOUR_GITHUB_USERNAME/shape-detective-ar@main/assets/models/st5_counter_cube.glb"
+   },
+   "created_at": "2026-12-15T17:30:00.000000Z",
+   "updated_at": "2026-12-15T17:30:00.000000Z",
+   "transform_scale_x": 0.75,
+   "transform_scale_y": 0.75,
+   "transform_scale_z": 0.75,
+   "visible": true,
+   "object_list_version_id": 524,
+   "behaviours": [
+    {
+     "id": 9100090,
+     "behaviour_list_id": 7,
+     "page_object_id": -700007200,
+     "source_page_object_id": -700007200,
+     "vars": {
+      "Index": "0",
+      "Loop": "1",
+      "Stop_animation_on_last_frame": "1",
+      "Delay": "0"
+     },
+     "created_at": "2026-12-15T17:30:00.000000Z",
+     "updated_at": "2026-12-15T17:30:00.000000Z"
+    },
+    {
+     "id": 9100091,
+     "behaviour_list_id": 1,
+     "page_object_id": -700007200,
+     "source_page_object_id": -700007200,
+     "vars": {
+      "url": "https://YOUR_GITHUB_USERNAME.github.io/shape-detective-ar/training/index.html#case5",
+      "target": "_blank"
+     },
+     "created_at": "2026-12-15T17:30:00.000000Z",
+     "updated_at": "2026-12-15T17:30:00.000000Z"
+    }
+   ]
+  },
+  {
+   "id": -700007300,
+   "object_list_id": 2,
+   "caption_tooltip": "st5_counter_cube.glb",
+   "transform_pos_x": 3.21,
+   "transform_pos_y": 0.01,
+   "transform_pos_z": 0.143,
+   "transform_rot_x": 0.0,
+   "transform_rot_y": -0.93,
+   "transform_rot_z": 0.0,
+   "transform_rot_w": 0,
+   "transform_scale": 1,
+   "scene_template_transform": "",
+   "vars": {
+    "url": "https://cdn.jsdelivr.net/gh/YOUR_GITHUB_USERNAME/shape-detective-ar@main/assets/models/st5_counter_cube.glb"
+   },
+   "created_at": "2026-12-15T17:30:00.000000Z",
+   "updated_at": "2026-12-15T17:30:00.000000Z",
+   "transform_scale_x": 0.75,
+   "transform_scale_y": 0.75,
+   "transform_scale_z": 0.75,
+   "visible": true,
+   "object_list_version_id": 524,
+   "behaviours": [
+    {
+     "id": 9100092,
+     "behaviour_list_id": 7,
+     "page_object_id": -700007300,
+     "source_page_object_id": -700007300,
+     "vars": {
+      "Index": "0",
+      "Loop": "1",
+      "Stop_animation_on_last_frame": "1",
+      "Delay": "0"
+     },
+     "created_at": "2026-12-15T17:30:00.000000Z",
+     "updated_at": "2026-12-15T17:30:00.000000Z"
+    },
+    {
+     "id": 9100093,
+     "behaviour_list_id": 1,
+     "page_object_id": -700007300,
+     "source_page_object_id": -700007300,
+     "vars": {
+      "url": "https://YOUR_GITHUB_USERNAME.github.io/shape-detective-ar/training/index.html#case5",
+      "target": "_blank"
+     },
+     "created_at": "2026-12-15T17:30:00.000000Z",
+     "updated_at": "2026-12-15T17:30:00.000000Z"
+    }
+   ]
+  },
+  {
+   "id": -700007400,
+   "object_list_id": 2,
+   "caption_tooltip": "st5_counter_cube.glb",
+   "transform_pos_x": 3.389,
+   "transform_pos_y": 0.01,
+   "transform_pos_z": 0.384,
+   "transform_rot_x": 0.0,
+   "transform_rot_y": -0.93,
+   "transform_rot_z": 0.0,
+   "transform_rot_w": 0,
+   "transform_scale": 1,
+   "scene_template_transform": "",
+   "vars": {
+    "url": "https://cdn.jsdelivr.net/gh/YOUR_GITHUB_USERNAME/shape-detective-ar@main/assets/models/st5_counter_cube.glb"
+   },
+   "created_at": "2026-12-15T17:30:00.000000Z",
+   "updated_at": "2026-12-15T17:30:00.000000Z",
+   "transform_scale_x": 0.75,
+   "transform_scale_y": 0.75,
+   "transform_scale_z": 0.75,
+   "visible": true,
+   "object_list_version_id": 524,
+   "behaviours": [
+    {
+     "id": 9100094,
+     "behaviour_list_id": 7,
+     "page_object_id": -700007400,
+     "source_page_object_id": -700007400,
+     "vars": {
+      "Index": "0",
+      "Loop": "1",
+      "Stop_animation_on_last_frame": "1",
+      "Delay": "0"
+     },
+     "created_at": "2026-12-15T17:30:00.000000Z",
+     "updated_at": "2026-12-15T17:30:00.000000Z"
+    },
+    {
+     "id": 9100095,
+     "behaviour_list_id": 1,
+     "page_object_id": -700007400,
+     "source_page_object_id": -700007400,
+     "vars": {
+      "url": "https://YOUR_GITHUB_USERNAME.github.io/shape-detective-ar/training/index.html#case5",
+      "target": "_blank"
+     },
+     "created_at": "2026-12-15T17:30:00.000000Z",
+     "updated_at": "2026-12-15T17:30:00.000000Z"
+    }
+   ]
+  },
+  {
+   "id": -700007500,
+   "object_list_id": 2,
+   "caption_tooltip": "st5_counter_sphere.glb",
+   "transform_pos_x": 3.892,
+   "transform_pos_y": 0.01,
+   "transform_pos_z": 1.057,
+   "transform_rot_x": 0.0,
+   "transform_rot_y": -0.93,
+   "transform_rot_z": 0.0,
+   "transform_rot_w": 0,
+   "transform_scale": 1,
+   "scene_template_transform": "",
+   "vars": {
+    "url": "https://cdn.jsdelivr.net/gh/YOUR_GITHUB_USERNAME/shape-detective-ar@main/assets/models/st5_counter_sphere.glb"
+   },
+   "created_at": "2026-12-15T17:30:00.000000Z",
+   "updated_at": "2026-12-15T17:30:00.000000Z",
+   "transform_scale_x": 0.75,
+   "transform_scale_y": 0.75,
+   "transform_scale_z": 0.75,
+   "visible": true,
+   "object_list_version_id": 524,
+   "behaviours": [
+    {
+     "id": 9100096,
+     "behaviour_list_id": 7,
+     "page_object_id": -700007500,
+     "source_page_object_id": -700007500,
+     "vars": {
+      "Index": "0",
+      "Loop": "1",
+      "Stop_animation_on_last_frame": "1",
+      "Delay": "0"
+     },
+     "created_at": "2026-12-15T17:30:00.000000Z",
+     "updated_at": "2026-12-15T17:30:00.000000Z"
+    },
+    {
+     "id": 9100097,
+     "behaviour_list_id": 1,
+     "page_object_id": -700007500,
+     "source_page_object_id": -700007500,
+     "vars": {
+      "url": "https://YOUR_GITHUB_USERNAME.github.io/shape-detective-ar/training/index.html#case5",
+      "target": "_blank"
+     },
+     "created_at": "2026-12-15T17:30:00.000000Z",
+     "updated_at": "2026-12-15T17:30:00.000000Z"
+    }
+   ]
+  },
+  {
+   "id": -700007600,
+   "object_list_id": 2,
+   "caption_tooltip": "st5_counter_sphere.glb",
+   "transform_pos_x": 4.071,
+   "transform_pos_y": 0.01,
+   "transform_pos_z": 1.298,
+   "transform_rot_x": 0.0,
+   "transform_rot_y": -0.93,
+   "transform_rot_z": 0.0,
+   "transform_rot_w": 0,
+   "transform_scale": 1,
+   "scene_template_transform": "",
+   "vars": {
+    "url": "https://cdn.jsdelivr.net/gh/YOUR_GITHUB_USERNAME/shape-detective-ar@main/assets/models/st5_counter_sphere.glb"
+   },
+   "created_at": "2026-12-15T17:30:00.000000Z",
+   "updated_at": "2026-12-15T17:30:00.000000Z",
+   "transform_scale_x": 0.75,
+   "transform_scale_y": 0.75,
+   "transform_scale_z": 0.75,
+   "visible": true,
+   "object_list_version_id": 524,
+   "behaviours": [
+    {
+     "id": 9100098,
+     "behaviour_list_id": 7,
+     "page_object_id": -700007600,
+     "source_page_object_id": -700007600,
+     "vars": {
+      "Index": "0",
+      "Loop": "1",
+      "Stop_animation_on_last_frame": "1",
+      "Delay": "0"
+     },
+     "created_at": "2026-12-15T17:30:00.000000Z",
+     "updated_at": "2026-12-15T17:30:00.000000Z"
+    },
+    {
+     "id": 9100099,
+     "behaviour_list_id": 1,
+     "page_object_id": -700007600,
+     "source_page_object_id": -700007600,
+     "vars": {
+      "url": "https://YOUR_GITHUB_USERNAME.github.io/shape-detective-ar/training/index.html#case5",
+      "target": "_blank"
+     },
+     "created_at": "2026-12-15T17:30:00.000000Z",
+     "updated_at": "2026-12-15T17:30:00.000000Z"
+    }
+   ]
+  },
+  {
+   "id": -700007700,
+   "object_list_id": 2,
+   "caption_tooltip": "st5_counter_sphere.glb",
+   "transform_pos_x": 4.25,
+   "transform_pos_y": 0.01,
+   "transform_pos_z": 1.538,
+   "transform_rot_x": 0.0,
+   "transform_rot_y": -0.93,
+   "transform_rot_z": 0.0,
+   "transform_rot_w": 0,
+   "transform_scale": 1,
+   "scene_template_transform": "",
+   "vars": {
+    "url": "https://cdn.jsdelivr.net/gh/YOUR_GITHUB_USERNAME/shape-detective-ar@main/assets/models/st5_counter_sphere.glb"
+   },
+   "created_at": "2026-12-15T17:30:00.000000Z",
+   "updated_at": "2026-12-15T17:30:00.000000Z",
+   "transform_scale_x": 0.75,
+   "transform_scale_y": 0.75,
+   "transform_scale_z": 0.75,
+   "visible": true,
+   "object_list_version_id": 524,
+   "behaviours": [
+    {
+     "id": 9100100,
+     "behaviour_list_id": 7,
+     "page_object_id": -700007700,
+     "source_page_object_id": -700007700,
+     "vars": {
+      "Index": "0",
+      "Loop": "1",
+      "Stop_animation_on_last_frame": "1",
+      "Delay": "0"
+     },
+     "created_at": "2026-12-15T17:30:00.000000Z",
+     "updated_at": "2026-12-15T17:30:00.000000Z"
+    },
+    {
+     "id": 9100101,
+     "behaviour_list_id": 1,
+     "page_object_id": -700007700,
+     "source_page_object_id": -700007700,
+     "vars": {
+      "url": "https://YOUR_GITHUB_USERNAME.github.io/shape-detective-ar/training/index.html#case5",
+      "target": "_blank"
+     },
+     "created_at": "2026-12-15T17:30:00.000000Z",
+     "updated_at": "2026-12-15T17:30:00.000000Z"
+    }
+   ]
+  },
+  {
+   "id": -700007800,
+   "object_list_id": 2,
+   "caption_tooltip": "st5_counter_sphere.glb",
+   "transform_pos_x": 4.132,
+   "transform_pos_y": 0.01,
+   "transform_pos_z": 0.878,
+   "transform_rot_x": 0.0,
+   "transform_rot_y": -0.93,
+   "transform_rot_z": 0.0,
+   "transform_rot_w": 0,
+   "transform_scale": 1,
+   "scene_template_transform": "",
+   "vars": {
+    "url": "https://cdn.jsdelivr.net/gh/YOUR_GITHUB_USERNAME/shape-detective-ar@main/assets/models/st5_counter_sphere.glb"
+   },
+   "created_at": "2026-12-15T17:30:00.000000Z",
+   "updated_at": "2026-12-15T17:30:00.000000Z",
+   "transform_scale_x": 0.75,
+   "transform_scale_y": 0.75,
+   "transform_scale_z": 0.75,
+   "visible": true,
+   "object_list_version_id": 524,
+   "behaviours": [
+    {
+     "id": 9100102,
+     "behaviour_list_id": 7,
+     "page_object_id": -700007800,
+     "source_page_object_id": -700007800,
+     "vars": {
+      "Index": "0",
+      "Loop": "1",
+      "Stop_animation_on_last_frame": "1",
+      "Delay": "0"
+     },
+     "created_at": "2026-12-15T17:30:00.000000Z",
+     "updated_at": "2026-12-15T17:30:00.000000Z"
+    },
+    {
+     "id": 9100103,
+     "behaviour_list_id": 1,
+     "page_object_id": -700007800,
+     "source_page_object_id": -700007800,
+     "vars": {
+      "url": "https://YOUR_GITHUB_USERNAME.github.io/shape-detective-ar/training/index.html#case5",
+      "target": "_blank"
+     },
+     "created_at": "2026-12-15T17:30:00.000000Z",
+     "updated_at": "2026-12-15T17:30:00.000000Z"
+    }
+   ]
+  },
+  {
+   "id": -700007900,
+   "object_list_id": 2,
+   "caption_tooltip": "st5_counter_sphere.glb",
+   "transform_pos_x": 4.311,
+   "transform_pos_y": 0.01,
+   "transform_pos_z": 1.118,
+   "transform_rot_x": 0.0,
+   "transform_rot_y": -0.93,
+   "transform_rot_z": 0.0,
+   "transform_rot_w": 0,
+   "transform_scale": 1,
+   "scene_template_transform": "",
+   "vars": {
+    "url": "https://cdn.jsdelivr.net/gh/YOUR_GITHUB_USERNAME/shape-detective-ar@main/assets/models/st5_counter_sphere.glb"
+   },
+   "created_at": "2026-12-15T17:30:00.000000Z",
+   "updated_at": "2026-12-15T17:30:00.000000Z",
+   "transform_scale_x": 0.75,
+   "transform_scale_y": 0.75,
+   "transform_scale_z": 0.75,
+   "visible": true,
+   "object_list_version_id": 524,
+   "behaviours": [
+    {
+     "id": 9100104,
+     "behaviour_list_id": 7,
+     "page_object_id": -700007900,
+     "source_page_object_id": -700007900,
+     "vars": {
+      "Index": "0",
+      "Loop": "1",
+      "Stop_animation_on_last_frame": "1",
+      "Delay": "0"
+     },
+     "created_at": "2026-12-15T17:30:00.000000Z",
+     "updated_at": "2026-12-15T17:30:00.000000Z"
+    },
+    {
+     "id": 9100105,
+     "behaviour_list_id": 1,
+     "page_object_id": -700007900,
+     "source_page_object_id": -700007900,
+     "vars": {
+      "url": "https://YOUR_GITHUB_USERNAME.github.io/shape-detective-ar/training/index.html#case5",
+      "target": "_blank"
+     },
+     "created_at": "2026-12-15T17:30:00.000000Z",
+     "updated_at": "2026-12-15T17:30:00.000000Z"
+    }
+   ]
+  },
+  {
+   "id": -700008000,
+   "object_list_id": 2,
+   "caption_tooltip": "st5_counter_cone.glb",
+   "transform_pos_x": 2.599,
+   "transform_pos_y": 0.01,
+   "transform_pos_z": 0.412,
+   "transform_rot_x": 0.0,
+   "transform_rot_y": -0.93,
+   "transform_rot_z": 0.0,
+   "transform_rot_w": 0,
+   "transform_scale": 1,
+   "scene_template_transform": "",
+   "vars": {
+    "url": "https://cdn.jsdelivr.net/gh/YOUR_GITHUB_USERNAME/shape-detective-ar@main/assets/models/st5_counter_cone.glb"
+   },
+   "created_at": "2026-12-15T17:30:00.000000Z",
+   "updated_at": "2026-12-15T17:30:00.000000Z",
+   "transform_scale_x": 0.75,
+   "transform_scale_y": 0.75,
+   "transform_scale_z": 0.75,
+   "visible": true,
+   "object_list_version_id": 524,
+   "behaviours": [
+    {
+     "id": 9100106,
+     "behaviour_list_id": 7,
+     "page_object_id": -700008000,
+     "source_page_object_id": -700008000,
+     "vars": {
+      "Index": "0",
+      "Loop": "1",
+      "Stop_animation_on_last_frame": "1",
+      "Delay": "0"
+     },
+     "created_at": "2026-12-15T17:30:00.000000Z",
+     "updated_at": "2026-12-15T17:30:00.000000Z"
+    },
+    {
+     "id": 9100107,
+     "behaviour_list_id": 1,
+     "page_object_id": -700008000,
+     "source_page_object_id": -700008000,
+     "vars": {
+      "url": "https://YOUR_GITHUB_USERNAME.github.io/shape-detective-ar/training/index.html#case5",
+      "target": "_blank"
+     },
+     "created_at": "2026-12-15T17:30:00.000000Z",
+     "updated_at": "2026-12-15T17:30:00.000000Z"
+    }
+   ]
+  },
+  {
+   "id": -700008100,
+   "object_list_id": 2,
+   "caption_tooltip": "st5_counter_cone.glb",
+   "transform_pos_x": 2.779,
+   "transform_pos_y": 0.01,
+   "transform_pos_z": 0.652,
+   "transform_rot_x": 0.0,
+   "transform_rot_y": -0.93,
+   "transform_rot_z": 0.0,
+   "transform_rot_w": 0,
+   "transform_scale": 1,
+   "scene_template_transform": "",
+   "vars": {
+    "url": "https://cdn.jsdelivr.net/gh/YOUR_GITHUB_USERNAME/shape-detective-ar@main/assets/models/st5_counter_cone.glb"
+   },
+   "created_at": "2026-12-15T17:30:00.000000Z",
+   "updated_at": "2026-12-15T17:30:00.000000Z",
+   "transform_scale_x": 0.75,
+   "transform_scale_y": 0.75,
+   "transform_scale_z": 0.75,
+   "visible": true,
+   "object_list_version_id": 524,
+   "behaviours": [
+    {
+     "id": 9100108,
+     "behaviour_list_id": 7,
+     "page_object_id": -700008100,
+     "source_page_object_id": -700008100,
+     "vars": {
+      "Index": "0",
+      "Loop": "1",
+      "Stop_animation_on_last_frame": "1",
+      "Delay": "0"
+     },
+     "created_at": "2026-12-15T17:30:00.000000Z",
+     "updated_at": "2026-12-15T17:30:00.000000Z"
+    },
+    {
+     "id": 9100109,
+     "behaviour_list_id": 1,
+     "page_object_id": -700008100,
+     "source_page_object_id": -700008100,
+     "vars": {
+      "url": "https://YOUR_GITHUB_USERNAME.github.io/shape-detective-ar/training/index.html#case5",
+      "target": "_blank"
+     },
+     "created_at": "2026-12-15T17:30:00.000000Z",
+     "updated_at": "2026-12-15T17:30:00.000000Z"
+    }
+   ]
+  },
+  {
+   "id": -700008200,
+   "object_list_id": 2,
+   "caption_tooltip": "st5_counter_cone.glb",
+   "transform_pos_x": 2.359,
+   "transform_pos_y": 0.01,
+   "transform_pos_z": 0.591,
+   "transform_rot_x": 0.0,
+   "transform_rot_y": -0.93,
+   "transform_rot_z": 0.0,
+   "transform_rot_w": 0,
+   "transform_scale": 1,
+   "scene_template_transform": "",
+   "vars": {
+    "url": "https://cdn.jsdelivr.net/gh/YOUR_GITHUB_USERNAME/shape-detective-ar@main/assets/models/st5_counter_cone.glb"
+   },
+   "created_at": "2026-12-15T17:30:00.000000Z",
+   "updated_at": "2026-12-15T17:30:00.000000Z",
+   "transform_scale_x": 0.75,
+   "transform_scale_y": 0.75,
+   "transform_scale_z": 0.75,
+   "visible": true,
+   "object_list_version_id": 524,
+   "behaviours": [
+    {
+     "id": 9100110,
+     "behaviour_list_id": 7,
+     "page_object_id": -700008200,
+     "source_page_object_id": -700008200,
+     "vars": {
+      "Index": "0",
+      "Loop": "1",
+      "Stop_animation_on_last_frame": "1",
+      "Delay": "0"
+     },
+     "created_at": "2026-12-15T17:30:00.000000Z",
+     "updated_at": "2026-12-15T17:30:00.000000Z"
+    },
+    {
+     "id": 9100111,
+     "behaviour_list_id": 1,
+     "page_object_id": -700008200,
+     "source_page_object_id": -700008200,
+     "vars": {
+      "url": "https://YOUR_GITHUB_USERNAME.github.io/shape-detective-ar/training/index.html#case5",
+      "target": "_blank"
+     },
+     "created_at": "2026-12-15T17:30:00.000000Z",
+     "updated_at": "2026-12-15T17:30:00.000000Z"
+    }
+   ]
+  },
+  {
+   "id": -700008300,
+   "object_list_id": 2,
+   "caption_tooltip": "st5_counter_cone.glb",
+   "transform_pos_x": 2.538,
+   "transform_pos_y": 0.01,
+   "transform_pos_z": 0.832,
+   "transform_rot_x": 0.0,
+   "transform_rot_y": -0.93,
+   "transform_rot_z": 0.0,
+   "transform_rot_w": 0,
+   "transform_scale": 1,
+   "scene_template_transform": "",
+   "vars": {
+    "url": "https://cdn.jsdelivr.net/gh/YOUR_GITHUB_USERNAME/shape-detective-ar@main/assets/models/st5_counter_cone.glb"
+   },
+   "created_at": "2026-12-15T17:30:00.000000Z",
+   "updated_at": "2026-12-15T17:30:00.000000Z",
+   "transform_scale_x": 0.75,
+   "transform_scale_y": 0.75,
+   "transform_scale_z": 0.75,
+   "visible": true,
+   "object_list_version_id": 524,
+   "behaviours": [
+    {
+     "id": 9100112,
+     "behaviour_list_id": 7,
+     "page_object_id": -700008300,
+     "source_page_object_id": -700008300,
+     "vars": {
+      "Index": "0",
+      "Loop": "1",
+      "Stop_animation_on_last_frame": "1",
+      "Delay": "0"
+     },
+     "created_at": "2026-12-15T17:30:00.000000Z",
+     "updated_at": "2026-12-15T17:30:00.000000Z"
+    },
+    {
+     "id": 9100113,
+     "behaviour_list_id": 1,
+     "page_object_id": -700008300,
+     "source_page_object_id": -700008300,
+     "vars": {
+      "url": "https://YOUR_GITHUB_USERNAME.github.io/shape-detective-ar/training/index.html#case5",
+      "target": "_blank"
+     },
+     "created_at": "2026-12-15T17:30:00.000000Z",
+     "updated_at": "2026-12-15T17:30:00.000000Z"
+    }
+   ]
+  },
+  {
+   "id": -700008400,
+   "object_list_id": 2,
+   "caption_tooltip": "st5_counter_cylinder.glb",
+   "transform_pos_x": 3.46,
+   "transform_pos_y": 0.01,
+   "transform_pos_z": 1.566,
+   "transform_rot_x": 0.0,
+   "transform_rot_y": -0.93,
+   "transform_rot_z": 0.0,
+   "transform_rot_w": 0,
+   "transform_scale": 1,
+   "scene_template_transform": "",
+   "vars": {
+    "url": "https://cdn.jsdelivr.net/gh/YOUR_GITHUB_USERNAME/shape-detective-ar@main/assets/models/st5_counter_cylinder.glb"
+   },
+   "created_at": "2026-12-15T17:30:00.000000Z",
+   "updated_at": "2026-12-15T17:30:00.000000Z",
+   "transform_scale_x": 0.75,
+   "transform_scale_y": 0.75,
+   "transform_scale_z": 0.75,
+   "visible": true,
+   "object_list_version_id": 524,
+   "behaviours": [
+    {
+     "id": 9100114,
+     "behaviour_list_id": 7,
+     "page_object_id": -700008400,
+     "source_page_object_id": -700008400,
+     "vars": {
+      "Index": "0",
+      "Loop": "1",
+      "Stop_animation_on_last_frame": "1",
+      "Delay": "0"
+     },
+     "created_at": "2026-12-15T17:30:00.000000Z",
+     "updated_at": "2026-12-15T17:30:00.000000Z"
+    },
+    {
+     "id": 9100115,
+     "behaviour_list_id": 1,
+     "page_object_id": -700008400,
+     "source_page_object_id": -700008400,
+     "vars": {
+      "url": "https://YOUR_GITHUB_USERNAME.github.io/shape-detective-ar/training/index.html#case5",
+      "target": "_blank"
+     },
+     "created_at": "2026-12-15T17:30:00.000000Z",
+     "updated_at": "2026-12-15T17:30:00.000000Z"
+    }
+   ]
+  },
+  {
+   "id": -700008500,
+   "object_list_id": 2,
+   "caption_tooltip": "st5_counter_cylinder.glb",
+   "transform_pos_x": 3.64,
+   "transform_pos_y": 0.01,
+   "transform_pos_z": 1.807,
+   "transform_rot_x": 0.0,
+   "transform_rot_y": -0.93,
+   "transform_rot_z": 0.0,
+   "transform_rot_w": 0,
+   "transform_scale": 1,
+   "scene_template_transform": "",
+   "vars": {
+    "url": "https://cdn.jsdelivr.net/gh/YOUR_GITHUB_USERNAME/shape-detective-ar@main/assets/models/st5_counter_cylinder.glb"
+   },
+   "created_at": "2026-12-15T17:30:00.000000Z",
+   "updated_at": "2026-12-15T17:30:00.000000Z",
+   "transform_scale_x": 0.75,
+   "transform_scale_y": 0.75,
+   "transform_scale_z": 0.75,
+   "visible": true,
+   "object_list_version_id": 524,
+   "behaviours": [
+    {
+     "id": 9100116,
+     "behaviour_list_id": 7,
+     "page_object_id": -700008500,
+     "source_page_object_id": -700008500,
+     "vars": {
+      "Index": "0",
+      "Loop": "1",
+      "Stop_animation_on_last_frame": "1",
+      "Delay": "0"
+     },
+     "created_at": "2026-12-15T17:30:00.000000Z",
+     "updated_at": "2026-12-15T17:30:00.000000Z"
+    },
+    {
+     "id": 9100117,
+     "behaviour_list_id": 1,
+     "page_object_id": -700008500,
+     "source_page_object_id": -700008500,
+     "vars": {
+      "url": "https://YOUR_GITHUB_USERNAME.github.io/shape-detective-ar/training/index.html#case5",
+      "target": "_blank"
+     },
+     "created_at": "2026-12-15T17:30:00.000000Z",
+     "updated_at": "2026-12-15T17:30:00.000000Z"
+    }
+   ]
+  },
+  {
+   "id": -700008600,
+   "object_list_id": 2,
+   "caption_tooltip": "st5_counter_cylinder.glb",
+   "transform_pos_x": 3.22,
+   "transform_pos_y": 0.01,
+   "transform_pos_z": 1.746,
+   "transform_rot_x": 0.0,
+   "transform_rot_y": -0.93,
+   "transform_rot_z": 0.0,
+   "transform_rot_w": 0,
+   "transform_scale": 1,
+   "scene_template_transform": "",
+   "vars": {
+    "url": "https://cdn.jsdelivr.net/gh/YOUR_GITHUB_USERNAME/shape-detective-ar@main/assets/models/st5_counter_cylinder.glb"
+   },
+   "created_at": "2026-12-15T17:30:00.000000Z",
+   "updated_at": "2026-12-15T17:30:00.000000Z",
+   "transform_scale_x": 0.75,
+   "transform_scale_y": 0.75,
+   "transform_scale_z": 0.75,
+   "visible": true,
+   "object_list_version_id": 524,
+   "behaviours": [
+    {
+     "id": 9100118,
+     "behaviour_list_id": 7,
+     "page_object_id": -700008600,
+     "source_page_object_id": -700008600,
+     "vars": {
+      "Index": "0",
+      "Loop": "1",
+      "Stop_animation_on_last_frame": "1",
+      "Delay": "0"
+     },
+     "created_at": "2026-12-15T17:30:00.000000Z",
+     "updated_at": "2026-12-15T17:30:00.000000Z"
+    },
+    {
+     "id": 9100119,
+     "behaviour_list_id": 1,
+     "page_object_id": -700008600,
+     "source_page_object_id": -700008600,
+     "vars": {
+      "url": "https://YOUR_GITHUB_USERNAME.github.io/shape-detective-ar/training/index.html#case5",
+      "target": "_blank"
+     },
+     "created_at": "2026-12-15T17:30:00.000000Z",
+     "updated_at": "2026-12-15T17:30:00.000000Z"
+    }
+   ]
+  },
+  {
+   "id": -700008700,
+   "object_list_id": 2,
+   "caption_tooltip": "st5_counter_cylinder.glb",
+   "transform_pos_x": 3.399,
+   "transform_pos_y": 0.01,
+   "transform_pos_z": 1.986,
+   "transform_rot_x": 0.0,
+   "transform_rot_y": -0.93,
+   "transform_rot_z": 0.0,
+   "transform_rot_w": 0,
+   "transform_scale": 1,
+   "scene_template_transform": "",
+   "vars": {
+    "url": "https://cdn.jsdelivr.net/gh/YOUR_GITHUB_USERNAME/shape-detective-ar@main/assets/models/st5_counter_cylinder.glb"
+   },
+   "created_at": "2026-12-15T17:30:00.000000Z",
+   "updated_at": "2026-12-15T17:30:00.000000Z",
+   "transform_scale_x": 0.75,
+   "transform_scale_y": 0.75,
+   "transform_scale_z": 0.75,
+   "visible": true,
+   "object_list_version_id": 524,
+   "behaviours": [
+    {
+     "id": 9100120,
+     "behaviour_list_id": 7,
+     "page_object_id": -700008700,
+     "source_page_object_id": -700008700,
+     "vars": {
+      "Index": "0",
+      "Loop": "1",
+      "Stop_animation_on_last_frame": "1",
+      "Delay": "0"
+     },
+     "created_at": "2026-12-15T17:30:00.000000Z",
+     "updated_at": "2026-12-15T17:30:00.000000Z"
+    },
+    {
+     "id": 9100121,
+     "behaviour_list_id": 1,
+     "page_object_id": -700008700,
+     "source_page_object_id": -700008700,
+     "vars": {
+      "url": "https://YOUR_GITHUB_USERNAME.github.io/shape-detective-ar/training/index.html#case5",
+      "target": "_blank"
+     },
+     "created_at": "2026-12-15T17:30:00.000000Z",
+     "updated_at": "2026-12-15T17:30:00.000000Z"
+    }
+   ]
+  },
+  {
+   "id": -700008800,
+   "object_list_id": 1,
+   "caption_tooltip": "symbol_less.png",
+   "transform_pos_x": 3.681,
+   "transform_pos_y": 0.3,
+   "transform_pos_z": 0.691,
+   "transform_rot_x": 0.0,
+   "transform_rot_y": -0.93,
+   "transform_rot_z": 0.0,
+   "transform_rot_w": 0,
+   "transform_scale": 1,
+   "scene_template_transform": "",
+   "vars": {
+    "url": "https://cdn.jsdelivr.net/gh/YOUR_GITHUB_USERNAME/shape-detective-ar@main/assets/img/symbol_less.png",
+    "Alpha_Transparency": "1"
+   },
+   "created_at": "2026-12-15T17:30:00.000000Z",
+   "updated_at": "2026-12-15T17:30:00.000000Z",
+   "transform_scale_x": 0.38,
+   "transform_scale_y": 0.38,
+   "transform_scale_z": 0.38,
+   "visible": true,
+   "object_list_version_id": 521,
+   "behaviours": [
+    {
+     "id": 9100122,
+     "behaviour_list_id": 1,
+     "page_object_id": -700008800,
+     "source_page_object_id": -700008800,
+     "vars": {
+      "url": "https://YOUR_GITHUB_USERNAME.github.io/shape-detective-ar/training/index.html#case5",
+      "target": "_blank"
+     },
+     "created_at": "2026-12-15T17:30:00.000000Z",
+     "updated_at": "2026-12-15T17:30:00.000000Z"
+    }
+   ]
+  },
+  {
+   "id": -700008900,
+   "object_list_id": 1,
+   "caption_tooltip": "symbol_equal.png",
+   "transform_pos_x": 2.999,
+   "transform_pos_y": 0.3,
+   "transform_pos_z": 1.199,
+   "transform_rot_x": 0.0,
+   "transform_rot_y": -0.93,
+   "transform_rot_z": 0.0,
+   "transform_rot_w": 0,
+   "transform_scale": 1,
+   "scene_template_transform": "",
+   "vars": {
+    "url": "https://cdn.jsdelivr.net/gh/YOUR_GITHUB_USERNAME/shape-detective-ar@main/assets/img/symbol_equal.png",
+    "Alpha_Transparency": "1"
+   },
+   "created_at": "2026-12-15T17:30:00.000000Z",
+   "updated_at": "2026-12-15T17:30:00.000000Z",
+   "transform_scale_x": 0.38,
+   "transform_scale_y": 0.38,
+   "transform_scale_z": 0.38,
+   "visible": true,
+   "object_list_version_id": 521,
+   "behaviours": [
+    {
+     "id": 9100123,
+     "behaviour_list_id": 1,
+     "page_object_id": -700008900,
+     "source_page_object_id": -700008900,
+     "vars": {
+      "url": "https://YOUR_GITHUB_USERNAME.github.io/shape-detective-ar/training/index.html#case5",
+      "target": "_blank"
+     },
+     "created_at": "2026-12-15T17:30:00.000000Z",
+     "updated_at": "2026-12-15T17:30:00.000000Z"
+    }
+   ]
+  },
+  {
+   "id": -700009000,
+   "object_list_id": 1,
+   "caption_tooltip": "code_panel.png",
+   "transform_pos_x": 2.398,
+   "transform_pos_y": 0.2,
+   "transform_pos_z": 1.647,
+   "transform_rot_x": 0.0,
+   "transform_rot_y": -0.93,
+   "transform_rot_z": 0.0,
+   "transform_rot_w": 0,
+   "transform_scale": 1,
+   "scene_template_transform": "",
+   "vars": {
+    "url": "https://cdn.jsdelivr.net/gh/YOUR_GITHUB_USERNAME/shape-detective-ar@main/assets/img/code_panel.png",
+    "Alpha_Transparency": "1"
+   },
+   "created_at": "2026-12-15T17:30:00.000000Z",
+   "updated_at": "2026-12-15T17:30:00.000000Z",
+   "transform_scale_x": 1.15,
+   "transform_scale_y": 1.15,
+   "transform_scale_z": 1.15,
+   "visible": true,
+   "object_list_version_id": 521,
+   "behaviours": [
+    {
+     "id": 9100124,
+     "behaviour_list_id": 1,
+     "page_object_id": -700009000,
+     "source_page_object_id": -700009000,
+     "vars": {
+      "url": "https://YOUR_GITHUB_USERNAME.github.io/shape-detective-ar/training/index.html#case5",
+      "target": "_blank"
+     },
+     "created_at": "2026-12-15T17:30:00.000000Z",
+     "updated_at": "2026-12-15T17:30:00.000000Z"
+    }
+   ]
+  }
+ ],
+ "isMywebarProject": true
+}
